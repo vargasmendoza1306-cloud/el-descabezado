@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://dtism6jmo8s7r"
-path="res://.godot/imported/sprite-sheet.png-fcc9d0b364232228d7ed1138173a2c02.ctex"
+path="res://.godot/imported/sprite-sheet.png-5247d24dd17c48b4ad0586a91f6a0c67.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Assets/Sprites/maps/Pixel Art VFX - Blood Mage - FREE Version/VFX2/sprite-sheet.png"
-dest_files=["res://.godot/imported/sprite-sheet.png-fcc9d0b364232228d7ed1138173a2c02.ctex"]
+source_file="res://assets/Sprites/maps/Pixel Art VFX - Blood Mage - FREE Version/VFX2/sprite-sheet.png"
+dest_files=["res://.godot/imported/sprite-sheet.png-5247d24dd17c48b4ad0586a91f6a0c67.ctex"]
 
 [params]
 

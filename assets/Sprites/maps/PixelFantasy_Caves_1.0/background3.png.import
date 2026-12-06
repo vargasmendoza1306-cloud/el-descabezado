@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://5wq1krp6tp53"
-path="res://.godot/imported/background3.png-6488d34ef7ba6c67d17cd29e19466524.ctex"
+path="res://.godot/imported/background3.png-9e0393111d7d19f8028d71d232f71359.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Assets/Sprites/maps/PixelFantasy_Caves_1.0/background3.png"
-dest_files=["res://.godot/imported/background3.png-6488d34ef7ba6c67d17cd29e19466524.ctex"]
+source_file="res://assets/Sprites/maps/PixelFantasy_Caves_1.0/background3.png"
+dest_files=["res://.godot/imported/background3.png-9e0393111d7d19f8028d71d232f71359.ctex"]
 
 [params]
 

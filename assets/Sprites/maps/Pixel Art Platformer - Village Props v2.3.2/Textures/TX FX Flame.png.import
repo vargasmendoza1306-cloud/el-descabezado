@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://bfyq5ta5ww8p1"
-path="res://.godot/imported/TX FX Flame.png-b27fce2a6dd5570baafe31889ba2ef81.ctex"
+path="res://.godot/imported/TX FX Flame.png-615d601380c67198781da5761e824fc6.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Assets/Sprites/maps/Pixel Art Platformer - Village Props v2.3.2/Textures/TX FX Flame.png"
-dest_files=["res://.godot/imported/TX FX Flame.png-b27fce2a6dd5570baafe31889ba2ef81.ctex"]
+source_file="res://assets/Sprites/maps/Pixel Art Platformer - Village Props v2.3.2/Textures/TX FX Flame.png"
+dest_files=["res://.godot/imported/TX FX Flame.png-615d601380c67198781da5761e824fc6.ctex"]
 
 [params]
 

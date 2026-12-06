@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://blbd4tgxp43k6"
-path="res://.godot/imported/BloodMage_skill1_start_frame6.png-0dd2b98c342829b74843314997fd9ef4.ctex"
+path="res://.godot/imported/BloodMage_skill1_start_frame6.png-ac8455525d1a6d628cadba7ed4b8d49b.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Assets/Sprites/maps/Pixel Art VFX - Blood Mage - FREE Version/VFX1/part1(start)/frames/BloodMage_skill1_start_frame6.png"
-dest_files=["res://.godot/imported/BloodMage_skill1_start_frame6.png-0dd2b98c342829b74843314997fd9ef4.ctex"]
+source_file="res://assets/Sprites/maps/Pixel Art VFX - Blood Mage - FREE Version/VFX1/part1(start)/frames/BloodMage_skill1_start_frame6.png"
+dest_files=["res://.godot/imported/BloodMage_skill1_start_frame6.png-ac8455525d1a6d628cadba7ed4b8d49b.ctex"]
 
 [params]
 

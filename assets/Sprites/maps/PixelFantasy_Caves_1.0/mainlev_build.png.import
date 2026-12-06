@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://c5bvrokdhj2rp"
-path="res://.godot/imported/mainlev_build.png-1760753c5ba308a86976b5731414fd3c.ctex"
+path="res://.godot/imported/mainlev_build.png-986b61c21a0767f37bfb7ad81c5a1517.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Assets/Sprites/maps/PixelFantasy_Caves_1.0/mainlev_build.png"
-dest_files=["res://.godot/imported/mainlev_build.png-1760753c5ba308a86976b5731414fd3c.ctex"]
+source_file="res://assets/Sprites/maps/PixelFantasy_Caves_1.0/mainlev_build.png"
+dest_files=["res://.godot/imported/mainlev_build.png-986b61c21a0767f37bfb7ad81c5a1517.ctex"]
 
 [params]
 

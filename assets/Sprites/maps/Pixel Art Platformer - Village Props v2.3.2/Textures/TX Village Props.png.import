@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://cvh1elqe37ox8"
-path="res://.godot/imported/TX Village Props.png-e7b6143ec824bafc797322ff9e6a3bb6.ctex"
+path="res://.godot/imported/TX Village Props.png-d1039f3f067e5d7b905e3eab817c024a.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Assets/Sprites/maps/Pixel Art Platformer - Village Props v2.3.2/Textures/TX Village Props.png"
-dest_files=["res://.godot/imported/TX Village Props.png-e7b6143ec824bafc797322ff9e6a3bb6.ctex"]
+source_file="res://assets/Sprites/maps/Pixel Art Platformer - Village Props v2.3.2/Textures/TX Village Props.png"
+dest_files=["res://.godot/imported/TX Village Props.png-d1039f3f067e5d7b905e3eab817c024a.ctex"]
 
 [params]
 

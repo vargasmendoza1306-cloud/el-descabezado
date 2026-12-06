@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://o0bwnguc7107"
-path="res://.godot/imported/sky.png-611bf996d6eb386b5de48b334ee90546.ctex"
+path="res://.godot/imported/sky.png-32a78d8c589411f6ea1d2e6c218d5228.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Assets/Sprites/Background/Plains parallax separate layers/Plains parallax separate layers/sky.png"
-dest_files=["res://.godot/imported/sky.png-611bf996d6eb386b5de48b334ee90546.ctex"]
+source_file="res://assets/Sprites/Background/Plains parallax separate layers/Plains parallax separate layers/sky.png"
+dest_files=["res://.godot/imported/sky.png-32a78d8c589411f6ea1d2e6c218d5228.ctex"]
 
 [params]
 
