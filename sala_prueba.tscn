@@ -1,0 +1,32 @@
+[gd_scene format=3 uid="uid://dtd51cu7se0hh"]
+
+[ext_resource type="PackedScene" uid="uid://b0qa3h6616jh7" path="res://descabezado.tscn" id="1_g6yvx"]
+[ext_resource type="PackedScene" uid="uid://0f0pexb5g231" path="res://sombra_menor/sombra_menor.tscn" id="2_l756x"]
+[ext_resource type="PackedScene" uid="uid://ueho770e723w" path="res://vigia_de_piedra.tscn" id="3_sm5su"]
+[ext_resource type="PackedScene" path="res://fragmento_herraduras.tscn" id="4_recuerdo"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_00lym"]
+size = Vector2(1139, 32)
+
+[node name="sala prueba" type="Node2D" unique_id=89604196]
+
+[node name="descabezado" parent="." unique_id=1613328975 instance=ExtResource("1_g6yvx")]
+position = Vector2(111, 84)
+
+[node name="piso" type="StaticBody2D" parent="." unique_id=1043609577]
+position = Vector2(320, 280)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="piso" unique_id=1208801962]
+position = Vector2(250, 0)
+shape = SubResource("RectangleShape2D_00lym")
+debug_color = Color(0.34527326, 0.48513365, 1, 0.41960785)
+
+[node name="SombraMenor" parent="." unique_id=943724624 instance=ExtResource("2_l756x")]
+visible = false
+position = Vector2(235, 122)
+
+[node name="VigiaDePiedra" parent="." unique_id=916024904 instance=ExtResource("3_sm5su")]
+position = Vector2(535, 172)
+
+[node name="FragmentoHerraduras" parent="." unique_id=1488842564 instance=ExtResource("4_recuerdo")]
+position = Vector2(142, 242)

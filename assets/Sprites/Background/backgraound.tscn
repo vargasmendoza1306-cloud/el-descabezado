@@ -1,0 +1,42 @@
+[gd_scene format=3 uid="uid://qs4ou1sytino"]
+
+[ext_resource type="Texture2D" uid="uid://o0bwnguc7107" path="res://Assets/Sprites/Background/Plains parallax separate layers/Plains parallax separate layers/sky.png" id="1_l2nbf"]
+[ext_resource type="Texture2D" uid="uid://c2xjy53qt271a" path="res://Assets/Sprites/Background/Plains parallax separate layers/Plains parallax separate layers/hill.png" id="2_r7udp"]
+[ext_resource type="Texture2D" uid="uid://b1ynp64jxguxw" path="res://Assets/Sprites/Background/Plains parallax separate layers/Plains parallax separate layers/forest.png" id="3_gs22p"]
+[ext_resource type="Texture2D" uid="uid://t56msxsv53y4" path="res://Assets/Sprites/Background/Plains parallax separate layers/Plains parallax separate layers/plains.png" id="4_joqae"]
+[ext_resource type="Texture2D" uid="uid://dt0848ajw5w51" path="res://Assets/Sprites/Background/Plains parallax separate layers/Plains parallax separate layers/grass.png" id="5_744s4"]
+[ext_resource type="Texture2D" uid="uid://cq4cho82tm163" path="res://Assets/Sprites/Background/Plains parallax separate layers/Plains parallax separate layers/clouds.png" id="6_kyoqh"]
+
+[node name="Backgraound" type="Node2D" unique_id=156514660]
+scale = Vector2(4, 4)
+
+[node name="Cielo" type="Parallax2D" parent="." unique_id=1238792632]
+
+[node name="Sprite2D" type="Sprite2D" parent="Cielo" unique_id=1645977168]
+texture = ExtResource("1_l2nbf")
+
+[node name="Montaña_lejana" type="Parallax2D" parent="." unique_id=180997806]
+repeat_times = 7
+
+[node name="Sprite2D" type="Sprite2D" parent="Montaña_lejana" unique_id=1140878305]
+texture = ExtResource("2_r7udp")
+
+[node name="bosque" type="Parallax2D" parent="." unique_id=371801474]
+
+[node name="Sprite2D" type="Sprite2D" parent="bosque" unique_id=384926016]
+texture = ExtResource("3_gs22p")
+
+[node name="prado" type="Parallax2D" parent="." unique_id=214107761]
+
+[node name="Sprite2D" type="Sprite2D" parent="prado" unique_id=2059350253]
+texture = ExtResource("4_joqae")
+
+[node name="pasto" type="Parallax2D" parent="." unique_id=1081284849]
+
+[node name="Sprite2D" type="Sprite2D" parent="pasto" unique_id=1357470564]
+texture = ExtResource("5_744s4")
+
+[node name="nubes" type="Parallax2D" parent="." unique_id=1558422534]
+
+[node name="Sprite2D" type="Sprite2D" parent="nubes" unique_id=1446577988]
+texture = ExtResource("6_kyoqh")
