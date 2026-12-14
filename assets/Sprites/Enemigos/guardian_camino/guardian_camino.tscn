@@ -1,0 +1,278 @@
+[gd_scene format=3 uid="uid://cp68pibn7jumc"]
+
+[ext_resource type="Script" uid="uid://xbsoiejpagqv" path="res://Assets/Sprites/Enemigos/guardian_camino/guardian_camino.gd" id="1"]
+[ext_resource type="Texture2D" uid="uid://b8m6fdvhmjlqk" path="res://Assets/Sprites/Enemigos/guardian_camino/sprites/fase_01/barrido/barrido_01.png" id="1_sprite"]
+[ext_resource type="AudioStream" uid="uid://dafuyee2j2yx6" path="res://Assets/Sprites/Enemigos/guardian_camino/aviso.wav" id="2_56gih"]
+[ext_resource type="Texture2D" uid="uid://dci6wmeyl2k0o" path="res://Assets/Sprites/Enemigos/guardian_camino/sprites/fase_01/barrido/barrido_02.png" id="2_sprite"]
+[ext_resource type="AudioStream" uid="uid://5jsfweevsht5" path="res://Assets/Sprites/Enemigos/guardian_camino/raspado.wav" id="3_nxq01"]
+[ext_resource type="Texture2D" uid="uid://c4jj2m2tugoma" path="res://Assets/Sprites/Enemigos/guardian_camino/sprites/fase_01/barrido/barrido_03.png" id="3_sprite"]
+[ext_resource type="AudioStream" uid="uid://cke5nodr0nef0" path="res://Assets/Sprites/Enemigos/guardian_camino/impacto.wav" id="4_h121a"]
+[ext_resource type="Texture2D" uid="uid://cpfqxaw1avdqc" path="res://Assets/Sprites/Enemigos/guardian_camino/sprites/fase_01/barrido/barrido_04.png" id="4_sprite"]
+[ext_resource type="AudioStream" uid="uid://xjdis2xu5v5n" path="res://Assets/Sprites/Enemigos/guardian_camino/cristal.wav" id="5_cnu8p"]
+[ext_resource type="Texture2D" uid="uid://gy0bnaxj5dy0" path="res://Assets/Sprites/Enemigos/guardian_camino/sprites/fase_01/caminar/caminar_01.png" id="5_sprite"]
+[ext_resource type="AudioStream" uid="uid://dprhyne1b6ahf" path="res://Assets/Sprites/Enemigos/guardian_camino/farol.wav" id="6_qm8ht"]
+[ext_resource type="Texture2D" uid="uid://dt1aqwlgqpci6" path="res://Assets/Sprites/Enemigos/guardian_camino/sprites/fase_01/caminar/caminar_02.png" id="6_sprite"]
+[ext_resource type="AudioStream" uid="uid://7go1sqf6h3s1" path="res://Assets/Sprites/Enemigos/guardian_camino/embestida.wav" id="7_qtufp"]
+[ext_resource type="Texture2D" uid="uid://k24snrgeoxxa" path="res://Assets/Sprites/Enemigos/guardian_camino/sprites/fase_01/caminar/caminar_03.png" id="7_sprite"]
+[ext_resource type="AudioStream" uid="uid://niiu2t0owbqp" path="res://Assets/Sprites/Enemigos/guardian_camino/marca.wav" id="8_bsk22"]
+[ext_resource type="Texture2D" uid="uid://cj7chbmjvs148" path="res://Assets/Sprites/Enemigos/guardian_camino/sprites/fase_01/caminar/caminar_04.png" id="8_sprite"]
+[ext_resource type="AudioStream" uid="uid://b81jhcrxhvxms" path="res://Assets/Sprites/Enemigos/guardian_camino/bloqueo.wav" id="9_as8li"]
+[ext_resource type="Texture2D" uid="uid://j7atvlsik5fq" path="res://Assets/Sprites/Enemigos/guardian_camino/sprites/fase_01/derrota/derrota_01.png" id="9_sprite"]
+[ext_resource type="AudioStream" uid="uid://dycb4eugdowxu" path="res://Assets/Sprites/Enemigos/guardian_camino/dano.wav" id="10_ce2fy"]
+[ext_resource type="Texture2D" uid="uid://bgldqu5llp0ok" path="res://Assets/Sprites/Enemigos/guardian_camino/sprites/fase_01/derrota/derrota_02.png" id="10_sprite"]
+[ext_resource type="AudioStream" uid="uid://c6oqppytt5kj1" path="res://Assets/Sprites/Enemigos/guardian_camino/paso.wav" id="11_2bsr8"]
+[ext_resource type="Texture2D" uid="uid://cjh3iutmn0ms5" path="res://Assets/Sprites/Enemigos/guardian_camino/sprites/fase_01/derrota/derrota_03.png" id="11_sprite"]
+[ext_resource type="Texture2D" uid="uid://d1tla3et5tfwh" path="res://Assets/Sprites/Enemigos/guardian_camino/sprites/fase_01/embestida/embestida_01.png" id="12_sprite"]
+[ext_resource type="Texture2D" uid="uid://cij5ou8ecssm7" path="res://Assets/Sprites/Enemigos/guardian_camino/sprites/fase_01/embestida/embestida_02.png" id="13_sprite"]
+[ext_resource type="Texture2D" uid="uid://dqiiretea6wpy" path="res://Assets/Sprites/Enemigos/guardian_camino/sprites/fase_01/embestida/embestida_03.png" id="14_sprite"]
+[ext_resource type="Texture2D" uid="uid://f5318nfcgn4j" path="res://Assets/Sprites/Enemigos/guardian_camino/sprites/fase_01/embestida/embestida_04.png" id="15_sprite"]
+[ext_resource type="Texture2D" uid="uid://bmg0pivcfd26w" path="res://Assets/Sprites/Enemigos/guardian_camino/sprites/fase_01/recibir_dano/recibir_dano_01.png" id="16_sprite"]
+[ext_resource type="Texture2D" uid="uid://khuyyi8ur5et" path="res://Assets/Sprites/Enemigos/guardian_camino/sprites/fase_01/recibir_dano/recibir_dano_02.png" id="17_sprite"]
+[ext_resource type="Texture2D" uid="uid://cdmvy3dyox33n" path="res://Assets/Sprites/Enemigos/guardian_camino/sprites/fase_01/reposo/reposo_01.png" id="18_sprite"]
+[ext_resource type="Texture2D" uid="uid://cr22byjjvsyrs" path="res://Assets/Sprites/Enemigos/guardian_camino/sprites/fase_01/reposo/reposo_02.png" id="19_sprite"]
+[ext_resource type="Texture2D" uid="uid://ctsngua8tab6p" path="res://Assets/Sprites/Enemigos/guardian_camino/sprites/fase_02/barrido_doble/barrido_doble_01.png" id="20_sprite"]
+[ext_resource type="Texture2D" uid="uid://3aujkomq1unl" path="res://Assets/Sprites/Enemigos/guardian_camino/sprites/fase_02/barrido_doble/barrido_doble_02.png" id="21_sprite"]
+[ext_resource type="Texture2D" uid="uid://qvugx362rsu1" path="res://Assets/Sprites/Enemigos/guardian_camino/sprites/fase_02/barrido_doble/barrido_doble_03.png" id="22_sprite"]
+[ext_resource type="Texture2D" uid="uid://b66r718db24bv" path="res://Assets/Sprites/Enemigos/guardian_camino/sprites/fase_02/barrido_doble/barrido_doble_04.png" id="23_sprite"]
+[ext_resource type="Texture2D" uid="uid://djbp6yuf8mjsp" path="res://Assets/Sprites/Enemigos/guardian_camino/sprites/fase_02/caminar/caminar_01.png" id="24_sprite"]
+[ext_resource type="Texture2D" uid="uid://co1j23bjk8r6l" path="res://Assets/Sprites/Enemigos/guardian_camino/sprites/fase_02/caminar/caminar_02.png" id="25_sprite"]
+[ext_resource type="Texture2D" uid="uid://bmpccltdm8lu8" path="res://Assets/Sprites/Enemigos/guardian_camino/sprites/fase_02/caminar/caminar_03.png" id="26_sprite"]
+[ext_resource type="Texture2D" uid="uid://lkwcoknp7of5" path="res://Assets/Sprites/Enemigos/guardian_camino/sprites/fase_02/caminar/caminar_04.png" id="27_sprite"]
+[ext_resource type="Texture2D" uid="uid://51vyboc1lm4n" path="res://Assets/Sprites/Enemigos/guardian_camino/sprites/fase_02/camino_marcado/camino_marcado_01.png" id="28_sprite"]
+[ext_resource type="Texture2D" uid="uid://crhpmd5t7hfa5" path="res://Assets/Sprites/Enemigos/guardian_camino/sprites/fase_02/camino_marcado/camino_marcado_02.png" id="29_sprite"]
+[ext_resource type="Texture2D" uid="uid://cp6dpgar85fj7" path="res://Assets/Sprites/Enemigos/guardian_camino/sprites/fase_02/camino_marcado/camino_marcado_03.png" id="30_sprite"]
+[ext_resource type="Texture2D" uid="uid://b4laqnkukoy3h" path="res://Assets/Sprites/Enemigos/guardian_camino/sprites/fase_02/camino_marcado/camino_marcado_04.png" id="31_sprite"]
+[ext_resource type="Texture2D" uid="uid://rnppxik6emn7" path="res://Assets/Sprites/Enemigos/guardian_camino/sprites/fase_02/derrota/derrota_01.png" id="32_sprite"]
+[ext_resource type="Texture2D" uid="uid://8a72l7v1lxbv" path="res://Assets/Sprites/Enemigos/guardian_camino/sprites/fase_02/derrota/derrota_02.png" id="33_sprite"]
+[ext_resource type="Texture2D" uid="uid://ccaitjerbv5ry" path="res://Assets/Sprites/Enemigos/guardian_camino/sprites/fase_02/derrota/derrota_03.png" id="34_sprite"]
+[ext_resource type="Texture2D" uid="uid://c2040l3633bnw" path="res://Assets/Sprites/Enemigos/guardian_camino/sprites/fase_02/embestida/embestida_01.png" id="35_sprite"]
+[ext_resource type="Texture2D" uid="uid://bpc2h1snum3yt" path="res://Assets/Sprites/Enemigos/guardian_camino/sprites/fase_02/embestida/embestida_02.png" id="36_sprite"]
+[ext_resource type="Texture2D" uid="uid://kwolor76hsx6" path="res://Assets/Sprites/Enemigos/guardian_camino/sprites/fase_02/embestida/embestida_03.png" id="37_sprite"]
+[ext_resource type="Texture2D" uid="uid://bibn8d5vg4wq4" path="res://Assets/Sprites/Enemigos/guardian_camino/sprites/fase_02/embestida/embestida_04.png" id="38_sprite"]
+[ext_resource type="Texture2D" uid="uid://bev0oykqmnvdp" path="res://Assets/Sprites/Enemigos/guardian_camino/sprites/fase_02/recibir_dano/recibir_dano_01.png" id="39_sprite"]
+[ext_resource type="Texture2D" uid="uid://dracalglfdjta" path="res://Assets/Sprites/Enemigos/guardian_camino/sprites/fase_02/recibir_dano/recibir_dano_02.png" id="40_sprite"]
+[ext_resource type="Texture2D" uid="uid://y0jmajel2566" path="res://Assets/Sprites/Enemigos/guardian_camino/sprites/fase_02/reposo/reposo_01.png" id="41_sprite"]
+[ext_resource type="Texture2D" uid="uid://jm6sci8hnv7g" path="res://Assets/Sprites/Enemigos/guardian_camino/sprites/fase_02/reposo/reposo_02.png" id="42_sprite"]
+
+[sub_resource type="RectangleShape2D" id="Rectangle"]
+size = Vector2(46, 99)
+
+[sub_resource type="SpriteFrames" id="GuardianFrames"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_sprite")
+}, {
+"duration": 1.0,
+"texture": ExtResource("2_sprite")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_sprite")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_sprite")
+}],
+"loop": 0,
+"name": &"fase_01_barrido",
+"speed": 4.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("5_sprite")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_sprite")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_sprite")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_sprite")
+}],
+"loop": 1,
+"name": &"fase_01_caminar",
+"speed": 8.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("9_sprite")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_sprite")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_sprite")
+}],
+"loop": 0,
+"name": &"fase_01_derrota",
+"speed": 4.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("12_sprite")
+}, {
+"duration": 1.0,
+"texture": ExtResource("13_sprite")
+}, {
+"duration": 1.0,
+"texture": ExtResource("14_sprite")
+}, {
+"duration": 1.0,
+"texture": ExtResource("15_sprite")
+}],
+"loop": 0,
+"name": &"fase_01_embestida",
+"speed": 4.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("16_sprite")
+}, {
+"duration": 1.0,
+"texture": ExtResource("17_sprite")
+}],
+"loop": 0,
+"name": &"fase_01_recibir_dano",
+"speed": 4.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("18_sprite")
+}, {
+"duration": 1.0,
+"texture": ExtResource("19_sprite")
+}],
+"loop": 1,
+"name": &"fase_01_reposo",
+"speed": 4.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("20_sprite")
+}, {
+"duration": 1.0,
+"texture": ExtResource("21_sprite")
+}, {
+"duration": 1.0,
+"texture": ExtResource("22_sprite")
+}, {
+"duration": 1.0,
+"texture": ExtResource("23_sprite")
+}],
+"loop": 0,
+"name": &"fase_02_barrido_doble",
+"speed": 4.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("24_sprite")
+}, {
+"duration": 1.0,
+"texture": ExtResource("25_sprite")
+}, {
+"duration": 1.0,
+"texture": ExtResource("26_sprite")
+}, {
+"duration": 1.0,
+"texture": ExtResource("27_sprite")
+}],
+"loop": 1,
+"name": &"fase_02_caminar",
+"speed": 8.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("28_sprite")
+}, {
+"duration": 1.0,
+"texture": ExtResource("29_sprite")
+}, {
+"duration": 1.0,
+"texture": ExtResource("30_sprite")
+}, {
+"duration": 1.0,
+"texture": ExtResource("31_sprite")
+}],
+"loop": 0,
+"name": &"fase_02_camino_marcado",
+"speed": 4.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("32_sprite")
+}, {
+"duration": 1.0,
+"texture": ExtResource("33_sprite")
+}, {
+"duration": 1.0,
+"texture": ExtResource("34_sprite")
+}],
+"loop": 0,
+"name": &"fase_02_derrota",
+"speed": 4.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("35_sprite")
+}, {
+"duration": 1.0,
+"texture": ExtResource("36_sprite")
+}, {
+"duration": 1.0,
+"texture": ExtResource("37_sprite")
+}, {
+"duration": 1.0,
+"texture": ExtResource("38_sprite")
+}],
+"loop": 0,
+"name": &"fase_02_embestida",
+"speed": 4.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("39_sprite")
+}, {
+"duration": 1.0,
+"texture": ExtResource("40_sprite")
+}],
+"loop": 0,
+"name": &"fase_02_recibir_dano",
+"speed": 4.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("41_sprite")
+}, {
+"duration": 1.0,
+"texture": ExtResource("42_sprite")
+}],
+"loop": 1,
+"name": &"fase_02_reposo",
+"speed": 4.0
+}]
+
+[node name="GuardianDelCamino" type="CharacterBody2D" unique_id=1557577303]
+collision_layer = 2
+script = ExtResource("1")
+AVISO = ExtResource("2_56gih")
+RASPADO = ExtResource("3_nxq01")
+IMPACTO = ExtResource("4_h121a")
+CRISTAL = ExtResource("5_cnu8p")
+FAROL = ExtResource("6_qm8ht")
+EMBESTIDA = ExtResource("7_qtufp")
+MARCA = ExtResource("8_bsk22")
+BLOQUEO = ExtResource("9_as8li")
+DANO = ExtResource("10_ce2fy")
+PASO = ExtResource("11_2bsr8")
+
+[node name="Colision" type="CollisionShape2D" parent="." unique_id=577630807]
+position = Vector2(0, -49.5)
+shape = SubResource("Rectangle")
+
+[node name="Animacion" type="AnimatedSprite2D" parent="." unique_id=2053854415]
+z_index = 1
+texture_filter = 1
+scale = Vector2(0.47, 0.47)
+sprite_frames = SubResource("GuardianFrames")
+animation = &"fase_01_reposo"
+offset = Vector2(0, -164)

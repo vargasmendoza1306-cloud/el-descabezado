@@ -1,0 +1,101 @@
+[gd_scene format=3 uid="uid://cn23evrw4wm5r"]
+
+[ext_resource type="Script" uid="uid://tw6f2d6kpqin" path="res://scripts/hud.gd" id="1_ahhtf"]
+
+[node name="HUD" type="CanvasLayer" unique_id=686052828]
+script = ExtResource("1_ahhtf")
+
+[node name="TopLeftPanel" type="PanelContainer" parent="." unique_id=186280499]
+offset_left = 16.0
+offset_top = 16.0
+offset_right = 56.0
+offset_bottom = 155.0
+
+[node name="VBox" type="VBoxContainer" parent="TopLeftPanel" unique_id=1627453629]
+layout_mode = 2
+
+[node name="LevelLabel" type="Label" parent="TopLeftPanel/VBox" unique_id=875610649]
+layout_mode = 2
+
+[node name="HPLabel" type="Label" parent="TopLeftPanel/VBox" unique_id=514081034]
+layout_mode = 2
+
+[node name="HPBar" type="ProgressBar" parent="TopLeftPanel/VBox" unique_id=632546585]
+layout_mode = 2
+
+[node name="EXPLabel" type="Label" parent="TopLeftPanel/VBox" unique_id=1467604651]
+layout_mode = 2
+
+[node name="EXPBar" type="ProgressBar" parent="TopLeftPanel/VBox" unique_id=365855684]
+layout_mode = 2
+
+[node name="SideMenu" type="VBoxContainer" parent="." unique_id=1429197234]
+custom_minimum_size = Vector2(130, 0)
+offset_left = 16.0
+offset_top = 180.0
+offset_right = 56.0
+offset_bottom = 236.0
+
+[node name="BtnExplorar" type="Button" parent="SideMenu" unique_id=2019684424]
+layout_mode = 2
+text = "Explorar"
+
+[node name="BtnInventario" type="Button" parent="SideMenu" unique_id=138872015]
+layout_mode = 2
+text = "Inventario"
+
+[node name="BtnHabilidades" type="Button" parent="SideMenu" unique_id=359884543]
+layout_mode = 2
+text = "Habilidades"
+
+[node name="BtnGuardar" type="Button" parent="SideMenu" unique_id=349576924]
+layout_mode = 2
+text = "Guardar"
+
+[node name="BtnSalir" type="Button" parent="SideMenu" unique_id=953093710]
+layout_mode = 2
+text = "Salir"
+
+[node name="BtnNuevaPartida" type="Button" parent="SideMenu" unique_id=13714267]
+layout_mode = 2
+text = "Nueva Partida"
+
+[node name="MinimapPanel" type="PanelContainer" parent="." unique_id=569310934]
+anchors_preset = 2
+anchor_top = 1.0
+anchor_bottom = 1.0
+offset_left = 16.0
+offset_top = -48.0
+offset_right = 56.0
+offset_bottom = -8.0
+grow_vertical = 0
+
+[node name="MinimapGrid" type="GridContainer" parent="MinimapPanel" unique_id=1065740937]
+layout_mode = 2
+columns = 3
+
+[node name="InfoPopup" type="PanelContainer" parent="." unique_id=1821850837]
+visible = false
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -20.0
+offset_top = -31.0
+offset_right = 20.0
+offset_bottom = 31.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="PopupVBox" type="VBoxContainer" parent="InfoPopup" unique_id=416843715]
+layout_mode = 2
+
+[node name="PopupTitle" type="Label" parent="InfoPopup/PopupVBox" unique_id=1064093292]
+layout_mode = 2
+
+[node name="PopupBody" type="Label" parent="InfoPopup/PopupVBox" unique_id=187784820]
+layout_mode = 2
+
+[node name="BtnCerrarPopup" type="Button" parent="InfoPopup/PopupVBox" unique_id=1532894586]
+layout_mode = 2

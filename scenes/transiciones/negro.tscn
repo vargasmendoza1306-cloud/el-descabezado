@@ -1,0 +1,46 @@
+[gd_scene format=3 uid="uid://bs2o61kuhnj4x"]
+
+[ext_resource type="Texture2D" uid="uid://d3rhxdd4jp1l7" path="res://Assets/Sprites/Background/Menu/negro.png" id="1_omvip"]
+
+[sub_resource type="Animation" id="Animation_2gfi2"]
+resource_name = "Fade_out"
+length = 0.96666664
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:modulate")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.96666664),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Color(1, 1, 1, 1), Color(1, 1, 1, 0)]
+}
+
+[sub_resource type="Animation" id="Animation_lxetw"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:modulate")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(1, 1, 1, 1)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_1sp7c"]
+_data = {
+&"Fade_out": SubResource("Animation_2gfi2"),
+&"RESET": SubResource("Animation_lxetw")
+}
+
+[node name="Negro" type="Sprite2D" unique_id=1302396622]
+texture = ExtResource("1_omvip")
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=1148824928]
+libraries/ = SubResource("AnimationLibrary_1sp7c")

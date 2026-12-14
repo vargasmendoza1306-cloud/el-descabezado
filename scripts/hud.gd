@@ -1,3 +1,5 @@
+
+
 extends CanvasLayer
 
 @onready var level_label: Label = $TopLeftPanel/VBox/LevelLabel
@@ -61,8 +63,7 @@ func _ready() -> void:
 	GameState.room_changed.connect(_update_minimap)
 
 	_build_minimap()
-	if SaveSystem.has_method("load_game"):
-		SaveSystem.load_game()
+	SaveSystem.cargar_al_inicio()
 	_update_stats()
 	_update_minimap(GameState.current_room)
 
@@ -97,22 +98,10 @@ func _trigger_death_and_restart() -> void:
 	_reset_game_to_start()
 
 func _reset_game_to_start() -> void:
-	if GameState.has_method("reset_state"):
-		GameState.reset_state()
-	else:
-		GameState.level = 1
-		GameState.exp = 0
-		GameState.exp_to_next = 100
-		GameState.max_hp = 5
-		GameState.hp = 5
-		GameState.damage = 1
-		GameState.unlocked_abilities.clear()
-		GameState.current_room = "z1_s1"
-		GameState.visited_rooms = ["z1_s1"]
-		if GameState.has_signal("stats_changed"):
-			GameState.stats_changed.emit()
-		if GameState.has_signal("room_changed"):
-			GameState.room_changed.emit(GameState.current_room)
+	GameState.reset_state()
+	if get_tree().current_scene != self:
+		get_tree().call_deferred("reload_current_scene")
+		return
 
 	_test_room_index = 0
 	_popup_token += 1
@@ -127,7 +116,7 @@ func _on_level_up(new_level: int) -> void:
 
 	var msg := "¡Subiste a Nivel %d!\nDaño actual: %d" % [new_level, GameState.damage]
 	if new_level == 2:
-		msg += "\nNueva habilidad: Dash"
+		msg += "\nDash disponible al recuperar las herraduras"
 	elif new_level == 3:
 		msg += "\nNueva habilidad: Eco del Cuello"
 	elif new_level == MAX_LEVEL:
@@ -180,11 +169,11 @@ func _on_explorar_pressed() -> void:
 	info_popup.visible = false
 
 func _on_inventario_pressed() -> void:
-	_show_popup("Inventario", "Banda Presidencial\nTraje Formal Oscuro\n(Sin objetos adicionales)", 3.5)
+	_show_popup("Inventario", "Túnica negra rasgada\nPin de Ecuador", 3.5)
 
 func _on_habilidades_pressed() -> void:
 	if GameState.unlocked_abilities.is_empty():
-		_show_popup("Habilidades", "Aún no has desbloqueado habilidades.\nSube a Nv. 2 para obtener Dash.", 3.5)
+		_show_popup("Habilidades", "Aún no has desbloqueado habilidades.\nRecupera las herraduras y alcanza el Nv. 2.", 3.5)
 	else:
 		var lista := ""
 		for ab in GameState.unlocked_abilities:
@@ -214,7 +203,7 @@ func _on_salir_pressed() -> void:
 
 # Teclas de prueba rápida solo al ejecutar hud.tscn directamente (F6)
 func _unhandled_input(event: InputEvent) -> void:
-	if _is_restarting_after_death:
+	if _is_restarting_after_death or get_tree().current_scene != self:
 		return
 
 	if event is InputEventKey and event.pressed and not event.echo:

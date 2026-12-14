@@ -1,0 +1,11 @@
+FAROLERO ERRANTE
+Copia la carpeta farolero_errante al lado de project.godot. En un AnimatedSprite2D asigna farolero_errante/animaciones.tres a Sprite Frames. Los PNG están alineados con el suelo en y=434 y el eje de apoyo en x=240. Con Centered activo, usa Offset (0, -194) si el origen está en los pies. Ajusta la escala del AnimatedSprite2D según tu mapa.
+
+Animaciones: reposo, caminar, aviso, barrido, recuperacion, recibir_dano y derrota. Reposo y caminar se repiten. Las otras se reproducen una vez.
+
+Eventos sugeridos (fotogramas contados desde 0):
+caminar: paso_01 en fotograma 0 y paso_02 en fotograma 2
+aviso: aviso_cadena cuando se alza el gancho, fotograma 2
+barrido: barrido_aire al entrar; impacto al confirmar contacto con el jugador
+recuperacion: recuperacion_gancho al empezar a tirar, fotograma 1
+recibir_dano y derrota: reproducir al entrar en cada animación

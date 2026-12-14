@@ -1,0 +1,52 @@
+[gd_scene format=3 uid="uid://ugy5em7tro1y"]
+
+[ext_resource type="Script" uid="uid://bass7l4krtb4" path="res://scenes/Menu/menu.gd" id="1_ic5kw"]
+[ext_resource type="PackedScene" uid="uid://beorx2f45mvx2" path="res://scenes/Principal/escena_principal.tscn" id="2_6wcv6"]
+[ext_resource type="Texture2D" uid="uid://c3e6v2aigetg3" path="res://Assets/Sprites/Background/Menu/Main.png" id="3_2qf5f"]
+[ext_resource type="AudioStream" uid="uid://1rh4fkc6otyq" path="res://sonidos/musica/sonic-exe.mp3" id="4_fi74l"]
+[ext_resource type="Script" uid="uid://3esgip44xn8p" path="res://scenes/Menu/musica.gd" id="5_fi74l"]
+[ext_resource type="AudioStream" uid="uid://b7qiqqssakhaq" path="res://sonidos/efectos/bonus-point.mp3" id="6_7hiy7"]
+
+[node name="Menu" type="Control" unique_id=41270094]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_ic5kw")
+_principal = ExtResource("2_6wcv6")
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=1741958962]
+
+[node name="TextureRect" type="TextureRect" parent="." unique_id=941141017]
+layout_mode = 0
+offset_left = -650.0
+offset_top = -325.0
+offset_right = 575.0
+offset_bottom = 324.0
+texture = ExtResource("3_2qf5f")
+expand_mode = 1
+
+[node name="RichTextLabel" type="RichTextLabel" parent="." unique_id=139496079]
+layout_mode = 0
+offset_left = -166.0
+offset_top = 163.0
+offset_right = 74.0
+offset_bottom = 188.0
+scale = Vector2(1.2, 1.2)
+bbcode_enabled = true
+text = "[pulse]presione enter para continuar[/pulse]"
+tab_size = 16
+justification_flags = 171
+
+[node name="Node" type="Node" parent="." unique_id=1357932276]
+
+[node name="Musica" type="AudioStreamPlayer2D" parent="Node" unique_id=584495689]
+stream = ExtResource("4_fi74l")
+volume_db = -20.0
+script = ExtResource("5_fi74l")
+
+[node name="Efecto1" type="AudioStreamPlayer" parent="Node" unique_id=1707574292]
+stream = ExtResource("6_7hiy7")
+volume_db = -25.0

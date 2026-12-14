@@ -7,7 +7,7 @@ signal room_changed(room_id: String)
 const MAX_LEVEL: int = 4
 const START_ROOM: String = "z1_s1"
 const BASE_MAX_HP: int = 5
-const BASE_DAMAGE: int = 1
+const BASE_DAMAGE: int = 2
 const BASE_EXP_TO_NEXT: int = 100
 
 var level: int = 1

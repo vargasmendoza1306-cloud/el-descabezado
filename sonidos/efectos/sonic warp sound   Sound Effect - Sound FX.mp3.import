@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://bkn1cp3dh7fw2"
+path="res://.godot/imported/sonic warp sound   Sound Effect - Sound FX.mp3-4c5962a23d0fa0eff558112b32f2b808.mp3str"
+
+[deps]
+
+source_file="res://sonidos/efectos/sonic warp sound   Sound Effect - Sound FX.mp3"
+dest_files=["res://.godot/imported/sonic warp sound   Sound Effect - Sound FX.mp3-4c5962a23d0fa0eff558112b32f2b808.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

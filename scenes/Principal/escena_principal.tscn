@@ -1,0 +1,15 @@
+[gd_scene format=3 uid="uid://beorx2f45mvx2"]
+
+[ext_resource type="Script" uid="uid://da0qoqpqnei0i" path="res://scenes/Principal/escena_principal.gd" id="1_tdvxt"]
+[ext_resource type="PackedScene" uid="uid://6ufvc2a12e8q" path="res://scenes/Niveles/Nivel_1/Nivel1.tscn" id="2_q5kp3"]
+[ext_resource type="PackedScene" uid="uid://crt5w3raelrf2" path="res://scenes/Panel_Historia/historia1.tscn" id="3_3f4k5"]
+[ext_resource type="PackedScene" uid="uid://bdjkfb44l1joj" path="res://scenes/Niveles/Nivel 2/nivel_2.tscn" id="3_x57do"]
+[ext_resource type="PackedScene" uid="uid://culufkdibv7kd" path="res://scenes/Niveles/Nivel3/nivel_3.tscn" id="4_3f4k5"]
+[ext_resource type="PackedScene" uid="uid://bse5p72ulmbhc" path="res://scenes/Panel_Historia/historia2.tscn" id="4_srrt4"]
+[ext_resource type="PackedScene" uid="uid://c84ft355n626d" path="res://scenes/Panel_Historia/historia3.tscn" id="6_r1uik"]
+[ext_resource type="PackedScene" uid="uid://d2mye4878g4k5" path="res://scenes/Niveles/Nivel4/nivel_4.tscn" id="8_8xqgk"]
+[ext_resource type="PackedScene" uid="uid://dim7u8adry2v4" path="res://scenes/Panel_Historia/Final.tscn" id="9_mduxv"]
+
+[node name="escena_principal" type="Node2D" unique_id=312887490]
+script = ExtResource("1_tdvxt")
+_niveles = Array[PackedScene]([ExtResource("3_3f4k5"), ExtResource("2_q5kp3"), ExtResource("4_srrt4"), ExtResource("3_x57do"), ExtResource("6_r1uik"), ExtResource("4_3f4k5"), ExtResource("8_8xqgk"), ExtResource("9_mduxv")])

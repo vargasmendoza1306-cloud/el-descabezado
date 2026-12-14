@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://ct8lodhvl5nba"
+path="res://.godot/imported/sonic 3  super form transformation sound - DGF.mp3-c14278546320b5123c31d7753154b095.mp3str"
+
+[deps]
+
+source_file="res://sonidos/efectos/sonic 3  super form transformation sound - DGF.mp3"
+dest_files=["res://.godot/imported/sonic 3  super form transformation sound - DGF.mp3-c14278546320b5123c31d7753154b095.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

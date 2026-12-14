@@ -1,0 +1,29 @@
+[gd_scene format=3 uid="uid://dmrwyw0ixdg4u"]
+
+[ext_resource type="Script" uid="uid://dygc8yt3kbnp3" path="res://scripts/onda_vigia.gd" id="1_sl8j1"]
+[ext_resource type="Texture2D" uid="uid://cje1erd3j21ja" path="res://Assets/Sprites/Enemigos/Vigia/onda_vigia_sprites.png" id="2_lq5we"]
+
+[sub_resource type="RectangleShape2D" id="Rectangulo"]
+size = Vector2(24, 14)
+
+[node name="OndaVigia" type="Node2D" unique_id=952726227]
+script = ExtResource("1_sl8j1")
+
+[node name="AreaAtaque" type="Area2D" parent="." unique_id=1608151579]
+visible = false
+collision_layer = 0
+collision_mask = 0
+monitoring = false
+monitorable = false
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="AreaAtaque" unique_id=2116404447]
+position = Vector2(0, -7)
+shape = SubResource("Rectangulo")
+debug_color = Color(1, 0.3, 0.15, 0.55)
+
+[node name="Efecto" type="Sprite2D" parent="." unique_id=1175421062]
+texture_filter = 1
+position = Vector2(0, -19.8)
+scale = Vector2(1.8, 1.8)
+texture = ExtResource("2_lq5we")
+hframes = 4
