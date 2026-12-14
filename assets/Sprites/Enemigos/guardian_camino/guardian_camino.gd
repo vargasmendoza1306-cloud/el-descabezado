@@ -67,6 +67,8 @@ func _physics_process(delta: float) -> void:
 	reloj += delta
 	destello = maxf(0.0, destello - delta)
 	var jugador := get_tree().get_first_node_in_group(&"jugador") as CharacterBody2D
+	if jugador != null and not jugador in get_collision_exceptions():
+		add_collision_exception_with(jugador)
 	if estado >= Estado.FRAGMENTO:
 		if estado == Estado.FRAGMENTO and jugador != null and jugador.global_position.distance_to(global_position + Vector2(0, -30)) < 56.0 and GameState.hp > 0:
 			_entrar(Estado.RECOGIDO)
@@ -77,8 +79,7 @@ func _physics_process(delta: float) -> void:
 		return
 
 	velocity.x = 0.0
-	if not is_on_floor():
-		velocity.y += 980.0 * delta
+	velocity.y += 980.0 * delta
 	if estado == Estado.GOLPE and ataque == Ataque.EMBESTIDA:
 		velocity.x = frente * (410.0 if fase == 1 else 470.0)
 	elif estado == Estado.GUARDIA and jugador != null and GameState.hp > 0 and is_on_floor():
@@ -86,7 +87,8 @@ func _physics_process(delta: float) -> void:
 		if absf(distancia) > 120.0 and absf(distancia) < 440.0:
 			frente = signf(distancia)
 			velocity.x = frente * 62.0
-	move_and_slide()
+	if estado != Estado.CAIDA:
+		move_and_slide()
 
 	match estado:
 		Estado.GUARDIA:
@@ -140,6 +142,7 @@ func _elegir(jugador: CharacterBody2D) -> void:
 	if ataque == Ataque.MARCAS:
 		for distancia_marca in [60.0, 128.0, 196.0]:
 			marcas.append(global_position + Vector2(frente * distancia_marca, 0))
+	Dialogos.combate(self, "guardian")
 	_entrar(Estado.AVISO)
 	var aviso := RASPADO if ataque in [Ataque.BARRIDO, Ataque.DOBLE] else PASO
 	Sonidos.reproducir(self, AVISO if ataque == Ataque.MARCAS else aviso)
@@ -222,6 +225,7 @@ func recibir_golpe(cantidad: int) -> void:
 	destello = 0.24
 	Sonidos.reproducir(self, DANO, -6.0)
 	if vida == 0:
+		Dialogos.recuerdo("guardian")
 		$Colision.set_deferred("disabled", true)
 		_entrar(Estado.CAIDA)
 		GameState.add_exp(experiencia)

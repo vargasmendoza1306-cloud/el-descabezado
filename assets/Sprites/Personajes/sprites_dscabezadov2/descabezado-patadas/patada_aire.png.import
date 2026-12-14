@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://ppdpw4gluj3h"
-path="res://.godot/imported/patada_aire.png-20531884e40ecd0dd2b78b563d03a055.ctex"
+path="res://.godot/imported/patada_aire.png-8e66ac15f8127d7ff013393c1d1b3503.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/Sprites/Personajes/sprites_dscabezadov2/descabezado-patadas/patada_aire.png"
-dest_files=["res://.godot/imported/patada_aire.png-20531884e40ecd0dd2b78b563d03a055.ctex"]
+source_file="res://Assets/Sprites/Personajes/sprites_dscabezadov2/descabezado-patadas/patada_aire.png"
+dest_files=["res://.godot/imported/patada_aire.png-8e66ac15f8127d7ff013393c1d1b3503.ctex"]
 
 [params]
 

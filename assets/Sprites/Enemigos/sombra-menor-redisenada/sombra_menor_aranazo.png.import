@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://p1vx01mt57jn"
-path="res://.godot/imported/sombra_menor_aranazo.png-bdd6f5d9ea4ba30cb2608f00c07b2767.ctex"
+path="res://.godot/imported/sombra_menor_aranazo.png-5150d7b6f72fb9bb00f643d29acf4ad1.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/Sprites/Enemigos/sombra-menor-redisenada/sombra_menor_aranazo.png"
-dest_files=["res://.godot/imported/sombra_menor_aranazo.png-bdd6f5d9ea4ba30cb2608f00c07b2767.ctex"]
+source_file="res://Assets/Sprites/Enemigos/sombra-menor-redisenada/sombra_menor_aranazo.png"
+dest_files=["res://.godot/imported/sombra_menor_aranazo.png-5150d7b6f72fb9bb00f643d29acf4ad1.ctex"]
 
 [params]
 

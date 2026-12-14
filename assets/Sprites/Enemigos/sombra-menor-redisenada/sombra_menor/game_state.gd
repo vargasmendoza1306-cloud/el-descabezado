@@ -11,6 +11,7 @@ const BASE_MAX_HP: int = 5
 const BASE_DAMAGE: int = 1
 const BASE_EXP_TO_NEXT: int = 100
 
+var frases := {}
 var first_memory_completed := false
 var level: int = 1
 var exp: int
@@ -25,10 +26,18 @@ var visited_rooms: Array[String] = [START_ROOM]
 func _ready() -> void:
 	_clamp_state()
 
+var inmunidad := 0.0
+
+func _physics_process(delta: float) -> void:
+	inmunidad = maxf(0.0, inmunidad - delta)
+
 func take_damage(amount: int) -> void:
 	if amount <= 0 or hp <= 0:
 		return
 
+	if inmunidad > 0:
+		return
+	inmunidad = 0.85
 	var previous_hp := hp
 	hp = maxi(hp - amount, 0)
 	player_damaged.emit(previous_hp - hp, hp)
@@ -67,7 +76,7 @@ func add_exp(amount: int) -> void:
 		if level == 2 and not ("dash" in unlocked_abilities):
 			unlocked_abilities.append("dash")
 		elif level == 3 and not ("eco_del_cuello" in unlocked_abilities):
-			unlocked_abilities.append("eco_del_cuello")
+			unlocked_abilities.append("golpe_reforzado")
 
 		level_up.emit(level)
 
@@ -91,6 +100,7 @@ func complete_first_memory() -> void:
 		return
 
 	first_memory_completed = true
+	Dialogos.recordar("herradura", "¡Mi caballo! Aquella noche iba montado.")
 	add_exp(BASE_EXP_TO_NEXT)
 
 
@@ -105,6 +115,9 @@ func enter_room(room_id: String) -> void:
 	room_changed.emit(current_room)
 
 func reset_state() -> void:
+	inmunidad = 0
+	frases.clear()
+	Dialogos.limpiar()
 	first_memory_completed = false
 	level = 1
 	exp = 0

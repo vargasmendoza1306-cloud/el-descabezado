@@ -1,92 +1,48 @@
 [gd_scene format=3 uid="uid://dim7u8adry2v4"]
-
-[ext_resource type="Script" uid="uid://cr2buqbgq6sde" path="res://scenes/Panel_Historia/historia.gd" id="1_8hg3k"]
-[ext_resource type="Texture2D" uid="uid://bv7dnye4dumke" path="res://Assets/Sprites/Background/Historia/historia 0 true.png" id="2_ky04h"]
-[ext_resource type="Script" uid="uid://c8qx4dkxcglry" path="res://scenes/Niveles/Nivel_1/node.gd" id="3_w37aq"]
-[ext_resource type="PackedScene" uid="uid://0f0pexb5g231" path="res://Assets/Sprites/Enemigos/sombra-menor-redisenada/sombra_menor/sombra_menor.tscn" id="4_pirh4"]
-[ext_resource type="AudioStream" uid="uid://1rh4fkc6otyq" path="res://sonidos/musica/sonic-exe.mp3" id="5_kfwau"]
-[ext_resource type="Script" uid="uid://3esgip44xn8p" path="res://scenes/Menu/musica.gd" id="6_c3ybr"]
-[ext_resource type="AudioStream" uid="uid://b7qiqqssakhaq" path="res://sonidos/efectos/bonus-point.mp3" id="7_tw0xp"]
-[ext_resource type="AudioStream" uid="uid://bkn1cp3dh7fw2" path="res://sonidos/efectos/sonic warp sound   Sound Effect - Sound FX.mp3" id="8_t64ne"]
-
-[node name="Historia" type="Control" unique_id=1543269289 node_paths=PackedStringArray("_enemigos")]
-layout_mode = 3
-anchors_preset = 15
-anchor_right = 1.0
-anchor_bottom = 1.0
-offset_left = -6.0
-offset_top = -167.0
-offset_right = -6.0
-offset_bottom = -167.0
-grow_horizontal = 2
-grow_vertical = 2
-script = ExtResource("1_8hg3k")
-_enemigos = NodePath("enemigos_contenedor")
-
-[node name="RichTextLabel" type="RichTextLabel" parent="." unique_id=1578684325]
-visible = false
-layout_mode = 0
-offset_left = -138.0
-offset_top = 168.0
-offset_right = 107.83333
-offset_bottom = 193.0
-scale = Vector2(1.2, 1.2)
-bbcode_enabled = true
-text = "[pulse]presione enter para continuar[/pulse]"
-tab_size = 16
-justification_flags = 171
-
-[node name="RichTextLabel2" type="RichTextLabel" parent="." unique_id=1307560622]
-layout_mode = 1
-anchors_preset = -1
-anchor_top = 0.009000001
-anchor_bottom = 0.009000001
-offset_left = -366.0
-offset_top = -152.832
-offset_right = 257.3333
-offset_bottom = 56.334656
-scale = Vector2(1.2, 1.2)
-theme_override_font_sizes/normal_font_size = 35
-bbcode_enabled = true
-text = "Gracias :D"
-tab_size = 20
+[ext_resource type="Script" path="res://scenes/Panel_Historia/historia.gd" id="1"]
+[ext_resource type="Texture2D" path="res://Assets/Sprites/Personajes/mujer_santa_rosa/abrazo_final/06.png" id="2"]
+[ext_resource type="AudioStream" path="res://sonidos/efectos/bonus-point.mp3" id="3"]
+[node name="Victoria" type="Control" node_paths=PackedStringArray("_enemigos")]
+offset_right = 1152.0
+offset_bottom = 648.0
+script = ExtResource("1")
+_enemigos = NodePath("Fin")
+[node name="Fin" type="Node" parent="."]
+[node name="Node" type="Node" parent="."]
+[node name="Efecto1" type="AudioStreamPlayer" parent="Node"]
+stream = ExtResource("3")
+autoplay = true
+[node name="Cielo" type="ColorRect" parent="."]
+offset_right = 1152.0
+offset_bottom = 648.0
+color = Color(0.102,0.078,0.17,1)
+[node name="Titulo" type="Label" parent="."]
+offset_top = 36.0
+offset_right = 1152.0
+offset_bottom = 108.0
+theme_override_colors/font_color = Color(1,0.8,0.47,1)
+theme_override_font_sizes/font_size = 52
+text = "¡Ganaste!"
 horizontal_alignment = 1
-vertical_alignment = 1
-justification_flags = 171
-
-[node name="Camera2D" type="Camera2D" parent="." unique_id=1259506208]
-
-[node name="TextureRect" type="TextureRect" parent="." unique_id=109094783]
-visible = false
-z_index = -10
-layout_mode = 0
-offset_left = -609.0
-offset_top = -334.0
-offset_right = 616.0
-offset_bottom = 315.0
-texture = ExtResource("2_ky04h")
+[node name="Abrazo" type="TextureRect" parent="."]
+offset_left = 386.0
+offset_top = 82.0
+offset_right = 766.0
+offset_bottom = 414.0
+texture = ExtResource("2")
 expand_mode = 1
-
-[node name="enemigos_contenedor" type="Node" parent="." unique_id=201489212 node_paths=PackedStringArray("efecto1")]
-script = ExtResource("3_w37aq")
-efecto1 = NodePath("../Node/Efecto1")
-
-[node name="SombraMenor" parent="enemigos_contenedor" unique_id=943724624 instance=ExtResource("4_pirh4")]
-visible = false
-position = Vector2(998, 101)
-
-[node name="Node" type="Node" parent="." unique_id=1437202427]
-
-[node name="Musica" type="AudioStreamPlayer2D" parent="Node" unique_id=272746124]
-stream = ExtResource("5_kfwau")
-volume_db = -20.0
-script = ExtResource("6_c3ybr")
-
-[node name="Efecto1" type="AudioStreamPlayer" parent="Node" unique_id=521274098]
-stream = ExtResource("7_tw0xp")
-volume_db = -25.0
-
-[node name="Efecto2" type="AudioStreamPlayer2D" parent="Node" unique_id=1915902423]
-stream = ExtResource("8_t64ne")
-volume_db = -25.0
-script = ExtResource("6_c3ybr")
+stretch_mode = 5
+texture_filter = 1
+[node name="Final" type="Label" parent="."]
+offset_top = 420.0
+offset_right = 1152.0
+theme_override_font_sizes/font_size = 23
+text = "Al amanecer, el párroco recordó por qué cabalgaba cada noche.\nEn Santa Rosa, ella le abrió la puerta y la llama se apagó.\nAsí nació la leyenda del Descabezado de Riobamba."
+horizontal_alignment = 1
+[node name="Volver" type="Label" parent="."]
+offset_top = 565.0
+offset_right = 1152.0
+theme_override_font_sizes/font_size = 18
+theme_override_colors/font_color = Color(0.9,0.78,1,1)
+text = "Pulsa Enter para volver al menú"
+horizontal_alignment = 1

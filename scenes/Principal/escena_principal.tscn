@@ -10,6 +10,8 @@
 [ext_resource type="PackedScene" uid="uid://d2mye4878g4k5" path="res://scenes/Niveles/Nivel4/nivel_4.tscn" id="8_8xqgk"]
 [ext_resource type="PackedScene" uid="uid://dim7u8adry2v4" path="res://scenes/Panel_Historia/Final.tscn" id="9_mduxv"]
 
+[ext_resource type="PackedScene" path="res://scenes/Niveles/Plaza.tscn" id="plaza"]
+
 [node name="escena_principal" type="Node2D" unique_id=312887490]
 script = ExtResource("1_tdvxt")
-_niveles = Array[PackedScene]([ExtResource("3_3f4k5"), ExtResource("2_q5kp3"), ExtResource("4_srrt4"), ExtResource("3_x57do"), ExtResource("6_r1uik"), ExtResource("4_3f4k5"), ExtResource("8_8xqgk"), ExtResource("9_mduxv")])
+_niveles = Array[PackedScene]([ExtResource("3_3f4k5"), ExtResource("2_q5kp3"), ExtResource("4_srrt4"), ExtResource("3_x57do"), ExtResource("6_r1uik"), ExtResource("4_3f4k5"), ExtResource("8_8xqgk"), ExtResource("plaza"), ExtResource("9_mduxv")])

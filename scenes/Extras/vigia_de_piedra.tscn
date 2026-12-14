@@ -2,51 +2,30 @@
 
 [ext_resource type="Script" uid="uid://dawueypt5l7d1" path="res://scripts/vigia_de_piedra.gd" id="1_2b8ii"]
 [ext_resource type="PackedScene" uid="uid://dmrwyw0ixdg4u" path="res://scenes/Extras/onda_vigia.tscn" id="2_lpmod"]
-[ext_resource type="Texture2D" uid="uid://cvoj1x3t4s8q1" path="res://Assets/Sprites/Enemigos/Vigia/vigia_ataque.png" id="2_qduyh"]
-[ext_resource type="Texture2D" uid="uid://81nu7tst1ai5" path="res://Assets/Sprites/Enemigos/Vigia/vigia_guardia.png" id="3_0lmd3"]
-[ext_resource type="Texture2D" uid="uid://dtfh7sow65hcr" path="res://Assets/Sprites/Enemigos/sombra-menor-redisenada/sombra_menor/vigia_morir.png" id="4_0lmd3"]
 [ext_resource type="Script" uid="uid://c6a1w3pjtacxi" path="res://Assets/Sprites/Enemigos/sombra-menor-redisenada/sombra_menor/destello_dano.gd" id="5_destello"]
 [ext_resource type="Script" uid="uid://bbv12iq7bmfxd" path="res://Assets/Sprites/Enemigos/sombra-menor-redisenada/sombra_menor/barra_vida_sombra.gd" id="6_barra"]
-
-[sub_resource type="AtlasTexture" id="AtlasTexture_g3nmm"]
-atlas = ExtResource("2_qduyh")
-region = Rect2(0, 0, 96, 104)
-
-[sub_resource type="AtlasTexture" id="AtlasTexture_rr7j4"]
-atlas = ExtResource("2_qduyh")
-region = Rect2(96, 0, 96, 104)
-
-[sub_resource type="AtlasTexture" id="AtlasTexture_t3mmp"]
-atlas = ExtResource("2_qduyh")
-region = Rect2(192, 0, 96, 104)
-
-[sub_resource type="AtlasTexture" id="AtlasTexture_nixyw"]
-atlas = ExtResource("3_0lmd3")
-region = Rect2(0, 0, 96, 104)
-
-[sub_resource type="AtlasTexture" id="AtlasTexture_4inrt"]
-atlas = ExtResource("4_0lmd3")
-region = Rect2(0, 0, 96, 104)
-
-[sub_resource type="AtlasTexture" id="AtlasTexture_s0m4i"]
-atlas = ExtResource("4_0lmd3")
-region = Rect2(96, 0, 96, 104)
-
-[sub_resource type="AtlasTexture" id="AtlasTexture_8srl8"]
-atlas = ExtResource("4_0lmd3")
-region = Rect2(192, 0, 96, 104)
+[ext_resource type="Texture2D" uid="uid://2wud6f08k2ft" path="res://Assets/Sprites/Enemigos/Vigia/ataque_01.png" id="ataque_1"]
+[ext_resource type="Texture2D" uid="uid://blw76mtix2r4h" path="res://Assets/Sprites/Enemigos/Vigia/ataque_02.png" id="ataque_2"]
+[ext_resource type="Texture2D" uid="uid://drweu2cyux3ik" path="res://Assets/Sprites/Enemigos/Vigia/ataque_03.png" id="ataque_3"]
+[ext_resource type="Texture2D" uid="uid://cytnkrced042l" path="res://Assets/Sprites/Enemigos/Vigia/guardia_01.png" id="guardia_1"]
+[ext_resource type="Texture2D" uid="uid://btwbok3bfu88o" path="res://Assets/Sprites/Enemigos/Vigia/guardia_02.png" id="guardia_2"]
+[ext_resource type="Texture2D" uid="uid://2exkp5pxjknv" path="res://Assets/Sprites/Enemigos/Vigia/morir_01.png" id="morir_1"]
+[ext_resource type="Texture2D" uid="uid://wp82hganq8ag" path="res://Assets/Sprites/Enemigos/Vigia/morir_02.png" id="morir_2"]
+[ext_resource type="Texture2D" uid="uid://b83oiuiv416me" path="res://Assets/Sprites/Enemigos/Vigia/morir_03.png" id="morir_3"]
+[ext_resource type="Texture2D" uid="uid://b7qoqyvsrfapg" path="res://Assets/Sprites/Enemigos/Vigia/recibir_dano_01.png" id="recibir_dano_1"]
+[ext_resource type="Texture2D" uid="uid://db3jit4q7pecc" path="res://Assets/Sprites/Enemigos/Vigia/recibir_dano_02.png" id="recibir_dano_2"]
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_ug6vk"]
 animations = [{
 "frames": [{
 "duration": 4.0,
-"texture": SubResource("AtlasTexture_g3nmm")
+"texture": ExtResource("ataque_1")
 }, {
 "duration": 1.0,
-"texture": SubResource("AtlasTexture_rr7j4")
+"texture": ExtResource("ataque_2")
 }, {
 "duration": 3.0,
-"texture": SubResource("AtlasTexture_t3mmp")
+"texture": ExtResource("ataque_3")
 }],
 "loop": 0,
 "name": &"ataque",
@@ -54,7 +33,10 @@ animations = [{
 }, {
 "frames": [{
 "duration": 1.0,
-"texture": SubResource("AtlasTexture_nixyw")
+"texture": ExtResource("guardia_1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("guardia_2")
 }],
 "loop": 1,
 "name": &"guardia",
@@ -62,16 +44,27 @@ animations = [{
 }, {
 "frames": [{
 "duration": 2.0,
-"texture": SubResource("AtlasTexture_4inrt")
+"texture": ExtResource("morir_1")
 }, {
 "duration": 3.0,
-"texture": SubResource("AtlasTexture_s0m4i")
+"texture": ExtResource("morir_2")
 }, {
 "duration": 3.0,
-"texture": SubResource("AtlasTexture_8srl8")
+"texture": ExtResource("morir_3")
 }],
 "loop": 0,
 "name": &"morir",
+"speed": 10.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("recibir_dano_1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("recibir_dano_2")
+}],
+"loop": 0,
+"name": &"recibir_dano",
 "speed": 10.0
 }]
 
@@ -82,22 +75,27 @@ size = Vector2(28, 58)
 collision_layer = 2
 script = ExtResource("1_2b8ii")
 OndaVigia = ExtResource("2_lpmod")
+vida = 6
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=524660859]
-scale = Vector2(1.4, 1.4)
+texture_filter = 1
+position = Vector2(0, 39)
+scale = Vector2(0.25, 0.25)
 sprite_frames = SubResource("SpriteFrames_ug6vk")
-animation = &"ataque"
+animation = &"guardia"
+offset = Vector2(0, -194)
+flip_h = true
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=414403709]
 position = Vector2(-7, 10)
 shape = SubResource("RectangleShape2D_k3k7o")
 
-[node name="DestelloDano" type="Node" parent="." unique_id=1781278001]
+[node name="DestelloDano" type="Node" parent="." unique_id=2119885868]
 script = ExtResource("5_destello")
 
-[node name="BarraVida" type="Node2D" parent="." unique_id=2138453066]
+[node name="BarraVida" type="Node2D" parent="." unique_id=330423870]
 position = Vector2(0, -84)
 script = ExtResource("6_barra")
 
-[node name="OrigenOnda" type="Marker2D" parent="." unique_id=1762873675]
+[node name="OrigenOnda" type="Marker2D" parent="." unique_id=1326196379]
 position = Vector2(0, 39)

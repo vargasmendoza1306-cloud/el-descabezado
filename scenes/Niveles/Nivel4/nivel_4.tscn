@@ -87,9 +87,8 @@ zoom = Vector2(1.2, 1.2)
 
 [node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="." unique_id=2068389289]
 
-[node name="enemigos_contenedor" type="Node" parent="." unique_id=480494080 node_paths=PackedStringArray("efecto1")]
+[node name="enemigos_contenedor" type="Node" parent="." unique_id=480494080]
 script = ExtResource("5_0gc2l")
-efecto1 = NodePath("")
 
 [node name="SombraMenor" parent="enemigos_contenedor" unique_id=943724624 instance=ExtResource("6_rww2h")]
 position = Vector2(1389, 783)
@@ -100,6 +99,7 @@ position = Vector2(1842, 807)
 [node name="audio" type="Node" parent="." unique_id=484320864]
 
 [node name="Musica" type="AudioStreamPlayer2D" parent="audio" unique_id=544705504]
+visible = false
 stream = ExtResource("8_2aduy")
 volume_db = -5.0
 script = ExtResource("9_mkde8")
@@ -115,9 +115,5 @@ position = Vector2(1211, 418)
 [node name="AnimationPlayer2" type="AnimationPlayer" parent="Negro" unique_id=1214565046]
 libraries/ = SubResource("AnimationLibrary_b6ewi")
 autoplay = &"Fade_out"
-
-[node name="FragmentoHerraduras" parent="." unique_id=949874969 instance=ExtResource("12_v4wnl")]
-visible = false
-position = Vector2(1572, 303)
 
 [node name="HUD" parent="." unique_id=686052828 instance=ExtResource("13_3a62t")]

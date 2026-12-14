@@ -264,6 +264,7 @@ MARCA = ExtResource("8_bsk22")
 BLOQUEO = ExtResource("9_as8li")
 DANO = ExtResource("10_ce2fy")
 PASO = ExtResource("11_2bsr8")
+vida_maxima = 40
 
 [node name="Colision" type="CollisionShape2D" parent="." unique_id=577630807]
 position = Vector2(0, -49.5)

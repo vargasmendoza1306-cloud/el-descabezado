@@ -158,7 +158,7 @@ Sonidos = ExtResource("2_kdqv1")
 SFX_ARANA = ExtResource("3_ddhdr")
 SFX_DANO = ExtResource("4_v6ov6")
 SFX_MUERTE = ExtResource("5_412g0")
-vida_maxima = 10
+vida_maxima = 14
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=585752193]
 position = Vector2(0, -16)

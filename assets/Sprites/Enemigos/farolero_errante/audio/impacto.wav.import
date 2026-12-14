@@ -3,12 +3,12 @@
 importer="wav"
 type="AudioStreamWAV"
 uid="uid://3pu0c1swx4n3"
-path="res://.godot/imported/impacto.wav-93fa430763902688090b0e319f1dcb8e.sample"
+path="res://.godot/imported/impacto.wav-cfb25d9797b021053c1c196be1ef89eb.sample"
 
 [deps]
 
-source_file="res://assets/Sprites/Enemigos/farolero_errante/audio/impacto.wav"
-dest_files=["res://.godot/imported/impacto.wav-93fa430763902688090b0e319f1dcb8e.sample"]
+source_file="res://Assets/Sprites/Enemigos/farolero_errante/audio/impacto.wav"
+dest_files=["res://.godot/imported/impacto.wav-cfb25d9797b021053c1c196be1ef89eb.sample"]
 
 [params]
 

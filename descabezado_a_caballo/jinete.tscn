@@ -1,0 +1,40 @@
+[gd_scene format=3]
+[ext_resource type="SpriteFrames" path="res://descabezado_a_caballo/animaciones.tres" id="1"]
+[ext_resource type="Script" path="res://descabezado_a_caballo/jinete.gd" id="2"]
+[ext_resource type="Script" path="res://comun/destello.gd" id="3"]
+[sub_resource type="RectangleShape2D" id="Cuerpo"]
+size = Vector2(56,73)
+
+[sub_resource type="RectangleShape2D" id="Carga"]
+size = Vector2(44, 52)
+
+[node name="Jinete" type="CharacterBody2D"]
+collision_layer = 1
+collision_mask = 1
+script = ExtResource("2")
+
+[node name="personaje" type="AnimatedSprite2D" parent="."]
+sprite_frames = ExtResource("1")
+animation = &"reposo"
+texture_filter = 1
+offset = Vector2(0,-217)
+position = Vector2(0,36)
+scale = Vector2(0.24,0.24)
+
+[node name="Cuerpo" type="CollisionShape2D" parent="."]
+position = Vector2(0,-0.5)
+shape = SubResource("Cuerpo")
+
+[node name="Carga" type="Area2D" parent="."]
+collision_layer = 0
+collision_mask = 3
+monitoring = false
+monitorable = false
+
+[node name="Forma" type="CollisionShape2D" parent="Carga"]
+position = Vector2(39, -2)
+shape = SubResource("Carga")
+debug_color = Color(1,0.34,0.15,0.55)
+
+[node name="Destello" type="Node" parent="."]
+script = ExtResource("3")

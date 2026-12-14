@@ -3,12 +3,12 @@
 importer="wav"
 type="AudioStreamWAV"
 uid="uid://cx3f0mcs3gbjm"
-path="res://.godot/imported/aviso_cadena.wav-038120055ac8cc968cc2e63070e558f1.sample"
+path="res://.godot/imported/aviso_cadena.wav-621f8e7c46be06bcda320992d070898d.sample"
 
 [deps]
 
-source_file="res://assets/Sprites/Enemigos/farolero_errante/audio/aviso_cadena.wav"
-dest_files=["res://.godot/imported/aviso_cadena.wav-038120055ac8cc968cc2e63070e558f1.sample"]
+source_file="res://Assets/Sprites/Enemigos/farolero_errante/audio/aviso_cadena.wav"
+dest_files=["res://.godot/imported/aviso_cadena.wav-621f8e7c46be06bcda320992d070898d.sample"]
 
 [params]
 

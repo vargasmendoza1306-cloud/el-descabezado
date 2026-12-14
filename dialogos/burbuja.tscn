@@ -1,0 +1,41 @@
+[gd_scene format=3 uid="uid://bg17ufpjvo3hg"]
+
+[ext_resource type="Script" uid="uid://dkh2hbdph5r8" path="res://dialogos/dialogos.gd" id="1"]
+
+[sub_resource type="StyleBoxFlat" id="fondo"]
+bg_color = Color(0.09, 0.07, 0.15, 0.96)
+corner_radius_top_left = 10
+corner_radius_top_right = 10
+corner_radius_bottom_right = 10
+corner_radius_bottom_left = 10
+
+[node name="Dialogos" type="CanvasLayer" unique_id=425895090]
+layer = 6
+script = ExtResource("1")
+
+[node name="Burbuja" type="Panel" parent="." unique_id=1239471307]
+offset_right = 294.0
+offset_bottom = 76.0
+mouse_filter = 2
+theme_override_styles/panel = SubResource("fondo")
+
+[node name="Punta" type="Polygon2D" parent="Burbuja" unique_id=2079828398]
+color = Color(0.09, 0.07, 0.15, 0.96)
+polygon = PackedVector2Array(-8, 0, 8, 0, 0, 9)
+
+[node name="Nombre" type="Label" parent="Burbuja" unique_id=1192675394]
+layout_mode = 0
+offset_left = 12.0
+offset_top = 5.0
+offset_right = 285.0
+offset_bottom = 24.0
+theme_override_font_sizes/font_size = 13
+
+[node name="Texto" type="Label" parent="Burbuja" unique_id=2056821697]
+layout_mode = 0
+offset_left = 12.0
+offset_top = 25.0
+offset_right = 282.0
+offset_bottom = 70.0
+theme_override_font_sizes/font_size = 16
+autowrap_mode = 3

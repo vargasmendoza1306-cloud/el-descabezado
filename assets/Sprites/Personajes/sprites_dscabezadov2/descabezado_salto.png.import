@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://cwj1e65y21xkb"
-path="res://.godot/imported/descabezado_salto.png-4516633435b1ea555ec1375a248d7826.ctex"
+path="res://.godot/imported/descabezado_salto.png-3ab43bfe99d72cab347272719b056b19.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/Sprites/Personajes/sprites_dscabezadov2/descabezado_salto.png"
-dest_files=["res://.godot/imported/descabezado_salto.png-4516633435b1ea555ec1375a248d7826.ctex"]
+source_file="res://Assets/Sprites/Personajes/sprites_dscabezadov2/descabezado_salto.png"
+dest_files=["res://.godot/imported/descabezado_salto.png-3ab43bfe99d72cab347272719b056b19.ctex"]
 
 [params]
 

@@ -3,12 +3,12 @@
 importer="wav"
 type="AudioStreamWAV"
 uid="uid://xjdis2xu5v5n"
-path="res://.godot/imported/cristal.wav-1491f7a97003a1bca68e8ccc1ec64637.sample"
+path="res://.godot/imported/cristal.wav-6f5114b00cc5b4f25b2b7ef348491b64.sample"
 
 [deps]
 
-source_file="res://assets/Sprites/Enemigos/guardian_camino/cristal.wav"
-dest_files=["res://.godot/imported/cristal.wav-1491f7a97003a1bca68e8ccc1ec64637.sample"]
+source_file="res://Assets/Sprites/Enemigos/guardian_camino/cristal.wav"
+dest_files=["res://.godot/imported/cristal.wav-6f5114b00cc5b4f25b2b7ef348491b64.sample"]
 
 [params]
 

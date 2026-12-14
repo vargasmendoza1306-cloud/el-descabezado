@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://flqcdvtt0gqw"
-path="res://.godot/imported/Cabeza ardiente en carrera pixelada-2.png-1db869dc2f75cfbe73bfe1f9b96a8126.ctex"
+path="res://.godot/imported/Cabeza ardiente en carrera pixelada-2.png-f97841cb79a8e507607d317270da0faf.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/Sprites/Personajes/sprites_dscabezadov2/Cabeza ardiente en carrera pixelada-2.png"
-dest_files=["res://.godot/imported/Cabeza ardiente en carrera pixelada-2.png-1db869dc2f75cfbe73bfe1f9b96a8126.ctex"]
+source_file="res://Assets/Sprites/Personajes/sprites_dscabezadov2/Cabeza ardiente en carrera pixelada-2.png"
+dest_files=["res://.godot/imported/Cabeza ardiente en carrera pixelada-2.png-f97841cb79a8e507607d317270da0faf.ctex"]
 
 [params]
 

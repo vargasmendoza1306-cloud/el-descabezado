@@ -3,12 +3,12 @@
 importer="wav"
 type="AudioStreamWAV"
 uid="uid://b81jhcrxhvxms"
-path="res://.godot/imported/bloqueo.wav-42b3d20cfa792b18a5270feb4d785b86.sample"
+path="res://.godot/imported/bloqueo.wav-81dccd2f1acf2dd25c85860988428110.sample"
 
 [deps]
 
-source_file="res://assets/Sprites/Enemigos/guardian_camino/bloqueo.wav"
-dest_files=["res://.godot/imported/bloqueo.wav-42b3d20cfa792b18a5270feb4d785b86.sample"]
+source_file="res://Assets/Sprites/Enemigos/guardian_camino/bloqueo.wav"
+dest_files=["res://.godot/imported/bloqueo.wav-81dccd2f1acf2dd25c85860988428110.sample"]
 
 [params]
 

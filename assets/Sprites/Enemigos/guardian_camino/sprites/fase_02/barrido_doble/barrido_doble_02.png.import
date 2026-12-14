@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://3aujkomq1unl"
-path="res://.godot/imported/barrido_doble_02.png-c2a5ac10e8f27c61981f408d51a538ec.ctex"
+path="res://.godot/imported/barrido_doble_02.png-c1063c4610d143b3b5f0ec74d3da1c61.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/Sprites/Enemigos/guardian_camino/sprites/fase_02/barrido_doble/barrido_doble_02.png"
-dest_files=["res://.godot/imported/barrido_doble_02.png-c2a5ac10e8f27c61981f408d51a538ec.ctex"]
+source_file="res://Assets/Sprites/Enemigos/guardian_camino/sprites/fase_02/barrido_doble/barrido_doble_02.png"
+dest_files=["res://.godot/imported/barrido_doble_02.png-c1063c4610d143b3b5f0ec74d3da1c61.ctex"]
 
 [params]
 

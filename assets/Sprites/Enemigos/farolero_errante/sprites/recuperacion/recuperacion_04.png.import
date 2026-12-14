@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://bpka64idj5sr"
-path="res://.godot/imported/recuperacion_04.png-e9ff85c018d01d562be257154aafb29d.ctex"
+path="res://.godot/imported/recuperacion_04.png-4389d937fc53898c03fae0db803fde3d.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/Sprites/Enemigos/farolero_errante/sprites/recuperacion/recuperacion_04.png"
-dest_files=["res://.godot/imported/recuperacion_04.png-e9ff85c018d01d562be257154aafb29d.ctex"]
+source_file="res://Assets/Sprites/Enemigos/farolero_errante/sprites/recuperacion/recuperacion_04.png"
+dest_files=["res://.godot/imported/recuperacion_04.png-4389d937fc53898c03fae0db803fde3d.ctex"]
 
 [params]
 

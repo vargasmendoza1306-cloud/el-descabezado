@@ -93,7 +93,7 @@ script = ExtResource("5_c23pv")
 efecto1 = NodePath("../audio/AudioStreamPlayer")
 
 [node name="SombraMenor" parent="enemigos_contenedor" unique_id=943724624 instance=ExtResource("4_osq7w")]
-position = Vector2(1292, 89)
+position = Vector2(1270, 338)
 
 [node name="audio" type="Node" parent="." unique_id=991332795]
 
@@ -115,5 +115,4 @@ libraries/ = SubResource("AnimationLibrary_a8dam")
 autoplay = &"Fade_out"
 
 [node name="FragmentoHerraduras" parent="." unique_id=949874969 instance=ExtResource("6_osq7w")]
-visible = false
-position = Vector2(1572, 303)
+position = Vector2(1800, 355)

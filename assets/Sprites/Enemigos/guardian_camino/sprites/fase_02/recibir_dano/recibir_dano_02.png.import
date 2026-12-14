@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://dracalglfdjta"
-path="res://.godot/imported/recibir_dano_02.png-9310cd0fbffa3dfe7b886d6e3332db15.ctex"
+path="res://.godot/imported/recibir_dano_02.png-2b475196f226614bb85ecbd0cc0668cb.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/Sprites/Enemigos/guardian_camino/sprites/fase_02/recibir_dano/recibir_dano_02.png"
-dest_files=["res://.godot/imported/recibir_dano_02.png-9310cd0fbffa3dfe7b886d6e3332db15.ctex"]
+source_file="res://Assets/Sprites/Enemigos/guardian_camino/sprites/fase_02/recibir_dano/recibir_dano_02.png"
+dest_files=["res://.godot/imported/recibir_dano_02.png-2b475196f226614bb85ecbd0cc0668cb.ctex"]
 
 [params]
 

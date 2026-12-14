@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://dgtsavjhym70e"
-path="res://.godot/imported/guardia_01.png-c86cd5fdddd4469b375fef89741a18b1.ctex"
+path="res://.godot/imported/guardia_01.png-fd1864027aeaf3a78d78ea3d50695988.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/Sprites/Enemigos/vigia_de_piedra_sprites/guardia/guardia_01.png"
-dest_files=["res://.godot/imported/guardia_01.png-c86cd5fdddd4469b375fef89741a18b1.ctex"]
+source_file="res://Assets/Sprites/Enemigos/vigia_de_piedra_sprites/guardia/guardia_01.png"
+dest_files=["res://.godot/imported/guardia_01.png-fd1864027aeaf3a78d78ea3d50695988.ctex"]
 
 [params]
 

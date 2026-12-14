@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://qfmc7dbc3ly8"
-path="res://.godot/imported/morir_02.png-83eac337208267947810f5963487b6b1.ctex"
+path="res://.godot/imported/morir_02.png-f2593b046defb40d8b49bd0a3c9dbf8c.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/Sprites/Enemigos/vigia_de_piedra_sprites/morir/morir_02.png"
-dest_files=["res://.godot/imported/morir_02.png-83eac337208267947810f5963487b6b1.ctex"]
+source_file="res://Assets/Sprites/Enemigos/vigia_de_piedra_sprites/morir/morir_02.png"
+dest_files=["res://.godot/imported/morir_02.png-f2593b046defb40d8b49bd0a3c9dbf8c.ctex"]
 
 [params]
 

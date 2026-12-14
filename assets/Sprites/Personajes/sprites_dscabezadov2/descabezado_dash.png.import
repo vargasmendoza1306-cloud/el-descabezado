@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://c88josoxhbfy2"
-path="res://.godot/imported/descabezado_dash.png-816bc40000ddd46013d7c95911f0cfba.ctex"
+path="res://.godot/imported/descabezado_dash.png-f2d7ad2c522c4ce1a5bc64db2faaed1f.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/Sprites/Personajes/sprites_dscabezadov2/descabezado_dash.png"
-dest_files=["res://.godot/imported/descabezado_dash.png-816bc40000ddd46013d7c95911f0cfba.ctex"]
+source_file="res://Assets/Sprites/Personajes/sprites_dscabezadov2/descabezado_dash.png"
+dest_files=["res://.godot/imported/descabezado_dash.png-f2d7ad2c522c4ce1a5bc64db2faaed1f.ctex"]
 
 [params]
 

@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://d1gqs0j4p8bat"]
 
 [ext_resource type="Script" uid="uid://d4m8v44qqb7g6" path="res://Assets/Sprites/Enemigos/farolero_errante/farolero_errante.gd" id="1"]
-[ext_resource type="SpriteFrames" path="res://Assets/Sprites/Enemigos/farolero_errante/animaciones.tres" id="2"]
+[ext_resource type="SpriteFrames" uid="uid://dlr6bevqgkq7c" path="res://Assets/Sprites/Enemigos/farolero_errante/animaciones.tres" id="2"]
 [ext_resource type="Script" uid="uid://bbv12iq7bmfxd" path="res://Assets/Sprites/Enemigos/sombra-menor-redisenada/sombra_menor/barra_vida_sombra.gd" id="3"]
 [ext_resource type="Script" uid="uid://c6a1w3pjtacxi" path="res://Assets/Sprites/Enemigos/sombra-menor-redisenada/sombra_menor/destello_dano.gd" id="4"]
 
@@ -14,6 +14,7 @@ size = Vector2(61, 22)
 [node name="FaroleroErrante" type="CharacterBody2D" unique_id=1477215684]
 collision_layer = 2
 script = ExtResource("1")
+vida_maxima = 12
 
 [node name="personaje" type="AnimatedSprite2D" parent="." unique_id=1946865468]
 texture_filter = 1

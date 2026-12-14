@@ -3,12 +3,12 @@
 importer="wav"
 type="AudioStreamWAV"
 uid="uid://cn4pagb233cdi"
-path="res://.godot/imported/recibir_dano.wav-87afe5d296ac4e37f0e2fff1b01898b7.sample"
+path="res://.godot/imported/recibir_dano.wav-77b770fd51343c66b875d2b2b8f7d2aa.sample"
 
 [deps]
 
-source_file="res://assets/Sprites/Enemigos/farolero_errante/audio/recibir_dano.wav"
-dest_files=["res://.godot/imported/recibir_dano.wav-87afe5d296ac4e37f0e2fff1b01898b7.sample"]
+source_file="res://Assets/Sprites/Enemigos/farolero_errante/audio/recibir_dano.wav"
+dest_files=["res://.godot/imported/recibir_dano.wav-77b770fd51343c66b875d2b2b8f7d2aa.sample"]
 
 [params]
 

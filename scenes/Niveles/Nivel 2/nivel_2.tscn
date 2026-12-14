@@ -89,14 +89,20 @@ script = ExtResource("3_v2gc1")
 efecto1 = NodePath("../audio/AudioStreamPlayer")
 
 [node name="FaroleroErrante2" parent="enemigos_contenedor" unique_id=1477215684 instance=ExtResource("1_bibls")]
-position = Vector2(156, 600)
+position = Vector2(1410, 800)
 
 [node name="SombraMenor" parent="enemigos_contenedor" unique_id=943724624 instance=ExtResource("4_kgmd0")]
-position = Vector2(998, 101)
+position = Vector2(1140, 770)
+
+[node name="SombraAlta" parent="enemigos_contenedor" instance=ExtResource("4_kgmd0")]
+position = Vector2(1420, 575)
+vida_maxima = 6
+distancia_deteccion = 145.0
 
 [node name="audio" type="Node" parent="." unique_id=1189093880]
 
 [node name="Musica" type="AudioStreamPlayer2D" parent="audio" unique_id=1869373120]
+visible = false
 stream = ExtResource("8_xif28")
 volume_db = -5.0
 script = ExtResource("9_ox574")

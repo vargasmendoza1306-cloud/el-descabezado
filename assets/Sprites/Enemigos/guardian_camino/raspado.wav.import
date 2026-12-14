@@ -3,12 +3,12 @@
 importer="wav"
 type="AudioStreamWAV"
 uid="uid://5jsfweevsht5"
-path="res://.godot/imported/raspado.wav-69d67841526918d033bc2b8077975958.sample"
+path="res://.godot/imported/raspado.wav-cbcc6aba2f5588b1486897d338682f04.sample"
 
 [deps]
 
-source_file="res://assets/Sprites/Enemigos/guardian_camino/raspado.wav"
-dest_files=["res://.godot/imported/raspado.wav-69d67841526918d033bc2b8077975958.sample"]
+source_file="res://Assets/Sprites/Enemigos/guardian_camino/raspado.wav"
+dest_files=["res://.godot/imported/raspado.wav-cbcc6aba2f5588b1486897d338682f04.sample"]
 
 [params]
 

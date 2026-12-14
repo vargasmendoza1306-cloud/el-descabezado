@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://dv6qd8ayev6si"
-path="res://.godot/imported/descabezado_dano.png-1a2700784ce26fb6974b0b8c4431274c.ctex"
+path="res://.godot/imported/descabezado_dano.png-104a21e05e04dbb5663dc9a24b62732e.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/Sprites/Personajes/sprites_dscabezadov2/descabezado-patadas/descabezado_dano.png"
-dest_files=["res://.godot/imported/descabezado_dano.png-1a2700784ce26fb6974b0b8c4431274c.ctex"]
+source_file="res://Assets/Sprites/Personajes/sprites_dscabezadov2/descabezado-patadas/descabezado_dano.png"
+dest_files=["res://.godot/imported/descabezado_dano.png-104a21e05e04dbb5663dc9a24b62732e.ctex"]
 
 [params]
 

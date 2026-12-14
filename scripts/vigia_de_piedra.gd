@@ -9,7 +9,7 @@ const SFX_MUERTE = preload("res://sonidos/vigia_muerte.wav")
 const GRAVEDAD := 980.0
 const ALCANCE := 42.0
 const TOLERANCIA_VERTICAL := 26.0
-const PAUSA_GOLPE := 0.8
+const PAUSA_GOLPE := 1.3
 #const OndaVigia = preload("res://onda_vigia.tscn")
 @export var OndaVigia: PackedScene
 
@@ -39,8 +39,7 @@ func _physics_process(delta: float) -> void:
 	if vida <= 0:
 		return
 
-	if not is_on_floor():
-		velocity.y += GRAVEDAD * delta
+	velocity.y += GRAVEDAD * delta
 	move_and_slide()
 	pausa_restante = maxf(0.0, pausa_restante - delta)
 
@@ -62,6 +61,7 @@ func _physics_process(delta: float) -> void:
 
 	if not atacando and pausa_restante == 0.0 and is_on_floor():
 		if jugador != null and _al_alcance(jugador):
+			Dialogos.combate(self, "vigia")
 			atacando = true
 			sprite.play(&"ataque")
 			sprite.set_frame_and_progress(0, 0.0)
@@ -86,6 +86,7 @@ func recibir_golpe(cantidad: int) -> void:
 	Sonidos.reproducir(self, SFX_DANO if vida > 0 else SFX_MUERTE)
 	print("Vida del Vigía: ", vida)
 	if vida == 0:
+		Dialogos.recuerdo("vigia")
 		atacando = false
 		impacto_pendiente = false
 		colision.set_deferred("disabled", true)
@@ -93,6 +94,9 @@ func recibir_golpe(cantidad: int) -> void:
 		if estado != null:
 			estado.call(&"add_exp", experiencia)
 		sprite.play(&"morir")
+	elif not atacando:
+		pausa_restante = maxf(pausa_restante, 0.22)
+		sprite.play(&"recibir_dano")
 
 
 func _esta_delante(jugador: Node2D) -> bool:
@@ -113,6 +117,8 @@ func _al_cambiar_fotograma() -> void:
 func _al_terminar_animacion() -> void:
 	if sprite.animation == &"morir":
 		queue_free()
+	elif sprite.animation == &"recibir_dano":
+		sprite.play(&"guardia")
 	elif sprite.animation == &"ataque":
 		atacando = false
 		pausa_restante = PAUSA_GOLPE

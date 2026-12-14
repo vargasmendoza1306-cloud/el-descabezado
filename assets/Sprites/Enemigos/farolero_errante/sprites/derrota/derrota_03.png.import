@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://c0lxclvy2jm6v"
-path="res://.godot/imported/derrota_03.png-46a1c3ae494eeccb31b13ac3ae92ad69.ctex"
+path="res://.godot/imported/derrota_03.png-29cd16fd18248b81998e69882b20bb9f.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/Sprites/Enemigos/farolero_errante/sprites/derrota/derrota_03.png"
-dest_files=["res://.godot/imported/derrota_03.png-46a1c3ae494eeccb31b13ac3ae92ad69.ctex"]
+source_file="res://Assets/Sprites/Enemigos/farolero_errante/sprites/derrota/derrota_03.png"
+dest_files=["res://.godot/imported/derrota_03.png-29cd16fd18248b81998e69882b20bb9f.ctex"]
 
 [params]
 

@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://be3h1e2hacflv"
-path="res://.godot/imported/sombra_menor_dano.png-0fc7548ca69040a940eb935e9fc061c3.ctex"
+path="res://.godot/imported/sombra_menor_dano.png-cf05af9eb80c14fcf259beadbbea129e.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/Sprites/Enemigos/sombra-menor-redisenada/sombra_menor_dano.png"
-dest_files=["res://.godot/imported/sombra_menor_dano.png-0fc7548ca69040a940eb935e9fc061c3.ctex"]
+source_file="res://Assets/Sprites/Enemigos/sombra-menor-redisenada/sombra_menor_dano.png"
+dest_files=["res://.godot/imported/sombra_menor_dano.png-cf05af9eb80c14fcf259beadbbea129e.ctex"]
 
 [params]
 

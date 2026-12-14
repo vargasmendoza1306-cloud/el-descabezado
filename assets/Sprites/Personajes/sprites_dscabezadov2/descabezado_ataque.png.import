@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://djjgel4vqceaj"
-path="res://.godot/imported/descabezado_ataque.png-7b3be3ef7d5c67baf9fc4f5eb0ea507d.ctex"
+path="res://.godot/imported/descabezado_ataque.png-77909ce0a056584ad488c437800c633c.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/Sprites/Personajes/sprites_dscabezadov2/descabezado_ataque.png"
-dest_files=["res://.godot/imported/descabezado_ataque.png-7b3be3ef7d5c67baf9fc4f5eb0ea507d.ctex"]
+source_file="res://Assets/Sprites/Personajes/sprites_dscabezadov2/descabezado_ataque.png"
+dest_files=["res://.godot/imported/descabezado_ataque.png-77909ce0a056584ad488c437800c633c.ctex"]
 
 [params]
 

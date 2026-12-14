@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://cpx48xlbohs6v"
-path="res://.godot/imported/recibir_dano_02.png-e65b4d4a2a15515199d5fbce40306899.ctex"
+path="res://.godot/imported/recibir_dano_02.png-f40d7afa1f685f75c3384d991f0e0690.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/Sprites/Enemigos/vigia_de_piedra_sprites/recibir_dano/recibir_dano_02.png"
-dest_files=["res://.godot/imported/recibir_dano_02.png-e65b4d4a2a15515199d5fbce40306899.ctex"]
+source_file="res://Assets/Sprites/Enemigos/vigia_de_piedra_sprites/recibir_dano/recibir_dano_02.png"
+dest_files=["res://.godot/imported/recibir_dano_02.png-f40d7afa1f685f75c3384d991f0e0690.ctex"]
 
 [params]
 

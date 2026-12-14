@@ -3,12 +3,12 @@
 importer="wav"
 type="AudioStreamWAV"
 uid="uid://vfigl2om2p50"
-path="res://.godot/imported/paso_01.wav-e0fb827a49075a3a0b3b44f3e3e05c09.sample"
+path="res://.godot/imported/paso_01.wav-bcec25862e1140b4dc1afd709ec94b23.sample"
 
 [deps]
 
-source_file="res://assets/Sprites/Enemigos/farolero_errante/audio/paso_01.wav"
-dest_files=["res://.godot/imported/paso_01.wav-e0fb827a49075a3a0b3b44f3e3e05c09.sample"]
+source_file="res://Assets/Sprites/Enemigos/farolero_errante/audio/paso_01.wav"
+dest_files=["res://.godot/imported/paso_01.wav-bcec25862e1140b4dc1afd709ec94b23.sample"]
 
 [params]
 

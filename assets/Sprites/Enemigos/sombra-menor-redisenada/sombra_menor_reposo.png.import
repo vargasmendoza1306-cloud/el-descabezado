@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://chhcm3fox36w7"
-path="res://.godot/imported/sombra_menor_reposo.png-06357fc618981d9b3388927dc15663bf.ctex"
+path="res://.godot/imported/sombra_menor_reposo.png-af2686643edd58bef8e820d2c2b202cf.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/Sprites/Enemigos/sombra-menor-redisenada/sombra_menor_reposo.png"
-dest_files=["res://.godot/imported/sombra_menor_reposo.png-06357fc618981d9b3388927dc15663bf.ctex"]
+source_file="res://Assets/Sprites/Enemigos/sombra-menor-redisenada/sombra_menor_reposo.png"
+dest_files=["res://.godot/imported/sombra_menor_reposo.png-af2686643edd58bef8e820d2c2b202cf.ctex"]
 
 [params]
 

@@ -2,15 +2,17 @@ extends Node
 
 const SAVE_PATH := "user://savegame.json"
 
+var reanudar := false
 var progreso_cargado := false
 
 func cargar_al_inicio() -> void:
 	if not progreso_cargado:
 		progreso_cargado = true
-		load_game()
+		reanudar = load_game()
 
 func save_game() -> bool:
 	var data := {
+		"frases": GameState.frases,
 		"first_memory_completed": GameState.first_memory_completed,
 		"level": mini(int(GameState.level), GameState.MAX_LEVEL),
 		"exp": int(GameState.exp),
@@ -54,6 +56,8 @@ func load_game() -> bool:
 
 	var data: Dictionary = json.data
 
+	Dialogos.limpiar()
+	GameState.frases = data.get("frases", {}) if data.get("frases", {}) is Dictionary else {}
 	GameState.first_memory_completed = bool(data.get("first_memory_completed", false))
 
 	var loaded_level: int = clampi(int(data.get("level", 1)), 1, GameState.MAX_LEVEL)

@@ -3,12 +3,12 @@
 importer="wav"
 type="AudioStreamWAV"
 uid="uid://niiu2t0owbqp"
-path="res://.godot/imported/marca.wav-d27c2970f2da22f88198eb5b2e89429e.sample"
+path="res://.godot/imported/marca.wav-b6874535abc64f962fa239d9910f6e89.sample"
 
 [deps]
 
-source_file="res://assets/Sprites/Enemigos/guardian_camino/marca.wav"
-dest_files=["res://.godot/imported/marca.wav-d27c2970f2da22f88198eb5b2e89429e.sample"]
+source_file="res://Assets/Sprites/Enemigos/guardian_camino/marca.wav"
+dest_files=["res://.godot/imported/marca.wav-b6874535abc64f962fa239d9910f6e89.sample"]
 
 [params]
 

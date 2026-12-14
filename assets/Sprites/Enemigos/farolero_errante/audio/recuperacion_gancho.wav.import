@@ -3,12 +3,12 @@
 importer="wav"
 type="AudioStreamWAV"
 uid="uid://bxb8lxmoypyre"
-path="res://.godot/imported/recuperacion_gancho.wav-9597e1d65d8e8c88893d88bade09d730.sample"
+path="res://.godot/imported/recuperacion_gancho.wav-83bdd4ef99331071653f7b91ac8fa615.sample"
 
 [deps]
 
-source_file="res://assets/Sprites/Enemigos/farolero_errante/audio/recuperacion_gancho.wav"
-dest_files=["res://.godot/imported/recuperacion_gancho.wav-9597e1d65d8e8c88893d88bade09d730.sample"]
+source_file="res://Assets/Sprites/Enemigos/farolero_errante/audio/recuperacion_gancho.wav"
+dest_files=["res://.godot/imported/recuperacion_gancho.wav-83bdd4ef99331071653f7b91ac8fa615.sample"]
 
 [params]
 

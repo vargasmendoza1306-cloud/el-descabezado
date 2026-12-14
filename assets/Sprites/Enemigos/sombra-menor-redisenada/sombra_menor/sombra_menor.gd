@@ -48,8 +48,7 @@ func _physics_process(delta: float) -> void:
 		return
 
 	pausa_restante = maxf(0.0, pausa_restante - delta)
-	if not is_on_floor():
-		velocity.y += GRAVEDAD * delta
+	velocity.y += GRAVEDAD * delta
 
 	velocity.x = 0.0
 	if recibiendo_dano:
@@ -83,6 +82,7 @@ func _physics_process(delta: float) -> void:
 				if absf(diferencia.x) > ALCANCE_GOLPE:
 					velocity.x = orientacion * velocidad
 				elif pausa_restante == 0.0 and is_on_floor() and _esta_al_alcance(diferencia):
+					Dialogos.combate(self, "sombra")
 					atacando = true
 					sprite.play(&"ataque")
 					sprite.set_frame_and_progress(0, 0.0)
@@ -109,6 +109,7 @@ func recibir_golpe(cantidad: int) -> void:
 		$DestelloDano.call("activar")
 	
 	if vida == 0:
+		Dialogos.recuerdo("sombra")
 		muriendo = true
 		recibiendo_dano = false
 		atacando = false

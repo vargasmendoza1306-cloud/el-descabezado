@@ -3,12 +3,12 @@
 importer="wav"
 type="AudioStreamWAV"
 uid="uid://7go1sqf6h3s1"
-path="res://.godot/imported/embestida.wav-bfcf4dcf39c938f55fbae51a1c4ccb2a.sample"
+path="res://.godot/imported/embestida.wav-6ed109fe1d824e77620f7809a33adcfb.sample"
 
 [deps]
 
-source_file="res://assets/Sprites/Enemigos/guardian_camino/embestida.wav"
-dest_files=["res://.godot/imported/embestida.wav-bfcf4dcf39c938f55fbae51a1c4ccb2a.sample"]
+source_file="res://Assets/Sprites/Enemigos/guardian_camino/embestida.wav"
+dest_files=["res://.godot/imported/embestida.wav-6ed109fe1d824e77620f7809a33adcfb.sample"]
 
 [params]
 

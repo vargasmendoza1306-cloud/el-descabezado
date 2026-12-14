@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://bq3tqmp6ba7h5"
-path="res://.godot/imported/idle_03.png-6a041d7aaa2597c7b739f58559966752.ctex"
+path="res://.godot/imported/idle_03.png-07e1f759492d763652b6c1a8ae48cf49.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/Sprites/Personajes/sprites_dscabezadov2/idle_03.png"
-dest_files=["res://.godot/imported/idle_03.png-6a041d7aaa2597c7b739f58559966752.ctex"]
+source_file="res://Assets/Sprites/Personajes/sprites_dscabezadov2/idle_03.png"
+dest_files=["res://.godot/imported/idle_03.png-07e1f759492d763652b6c1a8ae48cf49.ctex"]
 
 [params]
 

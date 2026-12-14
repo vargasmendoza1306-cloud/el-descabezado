@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://5ds7iqb0urad"
-path="res://.godot/imported/barrido_01.png-3ab77e92b69837826ee1673206cce5e4.ctex"
+path="res://.godot/imported/barrido_01.png-f2cdd6ed67038024a8d6b4c9b59cd106.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/Sprites/Enemigos/farolero_errante/sprites/barrido/barrido_01.png"
-dest_files=["res://.godot/imported/barrido_01.png-3ab77e92b69837826ee1673206cce5e4.ctex"]
+source_file="res://Assets/Sprites/Enemigos/farolero_errante/sprites/barrido/barrido_01.png"
+dest_files=["res://.godot/imported/barrido_01.png-f2cdd6ed67038024a8d6b4c9b59cd106.ctex"]
 
 [params]
 

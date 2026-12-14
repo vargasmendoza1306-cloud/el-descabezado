@@ -3,12 +3,12 @@
 importer="wav"
 type="AudioStreamWAV"
 uid="uid://dprhtljdd1g1x"
-path="res://.godot/imported/derrota.wav-eb6731883e4b6299b6f8d637e79df642.sample"
+path="res://.godot/imported/derrota.wav-2d7f26f4a2276dc189274e4e37de2bd9.sample"
 
 [deps]
 
-source_file="res://assets/Sprites/Enemigos/farolero_errante/audio/derrota.wav"
-dest_files=["res://.godot/imported/derrota.wav-eb6731883e4b6299b6f8d637e79df642.sample"]
+source_file="res://Assets/Sprites/Enemigos/farolero_errante/audio/derrota.wav"
+dest_files=["res://.godot/imported/derrota.wav-2d7f26f4a2276dc189274e4e37de2bd9.sample"]
 
 [params]
 

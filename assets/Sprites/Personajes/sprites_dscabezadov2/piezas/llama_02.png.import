@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://cofqtqydyn17s"
-path="res://.godot/imported/llama_02.png-c70fa9777f7ebf45ed2fe7e4317596e0.ctex"
+path="res://.godot/imported/llama_02.png-2951e964028cce0a7f1ca68a445061da.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/Sprites/Personajes/sprites_dscabezadov2/piezas/llama_02.png"
-dest_files=["res://.godot/imported/llama_02.png-c70fa9777f7ebf45ed2fe7e4317596e0.ctex"]
+source_file="res://Assets/Sprites/Personajes/sprites_dscabezadov2/piezas/llama_02.png"
+dest_files=["res://.godot/imported/llama_02.png-2951e964028cce0a7f1ca68a445061da.ctex"]
 
 [params]
 

@@ -128,14 +128,14 @@ func atacar() -> void:
 	consulta.shape = forma_ataque.shape
 	consulta.transform = forma_ataque.global_transform
 	consulta.exclude = [get_rid()]
-	var dano_golpe := 1
+	var dano_golpe := GameState.damage
 
 	if animacion_ataque == &"patada_suelo":
 		_configurar_area_patada(consulta, Vector2(33.0, 10.0), Vector2(38.0, 22.0))
-		dano_golpe = 2
+		dano_golpe = GameState.damage + 1
 	elif animacion_ataque == &"patada_aire":
 		_configurar_area_patada(consulta, Vector2(32.0, 25.0), Vector2(38.0, 30.0))
-		dano_golpe = 2
+		dano_golpe = GameState.damage + 1
 
 	var objetivos_golpeados: Array[Node2D] = []
 	for resultado in get_world_2d().direct_space_state.intersect_shape(consulta):

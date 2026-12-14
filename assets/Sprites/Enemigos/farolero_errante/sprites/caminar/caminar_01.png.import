@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://crxvhfn5r4h60"
-path="res://.godot/imported/caminar_01.png-e7f83284bda9ba323f07d50924494479.ctex"
+path="res://.godot/imported/caminar_01.png-f1e1ea7400ba0ab65bcb0f9a5f6d4f00.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/Sprites/Enemigos/farolero_errante/sprites/caminar/caminar_01.png"
-dest_files=["res://.godot/imported/caminar_01.png-e7f83284bda9ba323f07d50924494479.ctex"]
+source_file="res://Assets/Sprites/Enemigos/farolero_errante/sprites/caminar/caminar_01.png"
+dest_files=["res://.godot/imported/caminar_01.png-f1e1ea7400ba0ab65bcb0f9a5f6d4f00.ctex"]
 
 [params]
 

@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://k7ty4wplnvrd"
-path="res://.godot/imported/aviso_04.png-f3fa24254400f7ffd65c94b646045b11.ctex"
+path="res://.godot/imported/aviso_04.png-e14576ba8ede13fe994b55cd643582ab.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/Sprites/Enemigos/farolero_errante/sprites/aviso/aviso_04.png"
-dest_files=["res://.godot/imported/aviso_04.png-f3fa24254400f7ffd65c94b646045b11.ctex"]
+source_file="res://Assets/Sprites/Enemigos/farolero_errante/sprites/aviso/aviso_04.png"
+dest_files=["res://.godot/imported/aviso_04.png-e14576ba8ede13fe994b55cd643582ab.ctex"]
 
 [params]
 

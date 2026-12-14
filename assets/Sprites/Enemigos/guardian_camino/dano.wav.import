@@ -3,12 +3,12 @@
 importer="wav"
 type="AudioStreamWAV"
 uid="uid://dycb4eugdowxu"
-path="res://.godot/imported/dano.wav-d5f593e93ff978e9550cc281bacd2642.sample"
+path="res://.godot/imported/dano.wav-200ac9bd2d0ac10f11e4c4464f6829e7.sample"
 
 [deps]
 
-source_file="res://assets/Sprites/Enemigos/guardian_camino/dano.wav"
-dest_files=["res://.godot/imported/dano.wav-d5f593e93ff978e9550cc281bacd2642.sample"]
+source_file="res://Assets/Sprites/Enemigos/guardian_camino/dano.wav"
+dest_files=["res://.godot/imported/dano.wav-200ac9bd2d0ac10f11e4c4464f6829e7.sample"]
 
 [params]
 

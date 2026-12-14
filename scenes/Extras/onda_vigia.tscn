@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://dmrwyw0ixdg4u"]
 
 [ext_resource type="Script" uid="uid://dygc8yt3kbnp3" path="res://scripts/onda_vigia.gd" id="1_sl8j1"]
-[ext_resource type="Texture2D" uid="uid://cje1erd3j21ja" path="res://Assets/Sprites/Enemigos/Vigia/onda_vigia_sprites.png" id="2_lq5we"]
+[ext_resource type="Texture2D" path="res://Assets/Sprites/Enemigos/Vigia/temblor.png" id="2_lq5we"]
 
 [sub_resource type="RectangleShape2D" id="Rectangulo"]
 size = Vector2(24, 14)
@@ -26,4 +26,4 @@ texture_filter = 1
 position = Vector2(0, -19.8)
 scale = Vector2(1.8, 1.8)
 texture = ExtResource("2_lq5we")
-hframes = 4
+hframes = 8

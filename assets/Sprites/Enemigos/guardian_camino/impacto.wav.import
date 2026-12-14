@@ -3,12 +3,12 @@
 importer="wav"
 type="AudioStreamWAV"
 uid="uid://cke5nodr0nef0"
-path="res://.godot/imported/impacto.wav-4bfb69e975d3dd5d81cd409b2b1071d2.sample"
+path="res://.godot/imported/impacto.wav-c7492be794c6570711709b554f646a34.sample"
 
 [deps]
 
-source_file="res://assets/Sprites/Enemigos/guardian_camino/impacto.wav"
-dest_files=["res://.godot/imported/impacto.wav-4bfb69e975d3dd5d81cd409b2b1071d2.sample"]
+source_file="res://Assets/Sprites/Enemigos/guardian_camino/impacto.wav"
+dest_files=["res://.godot/imported/impacto.wav-c7492be794c6570711709b554f646a34.sample"]
 
 [params]
 

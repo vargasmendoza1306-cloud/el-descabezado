@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://bgldqu5llp0ok"
-path="res://.godot/imported/derrota_02.png-8702c6dd6140ade5f61dbd0fe228656d.ctex"
+path="res://.godot/imported/derrota_02.png-62c8bbccd57b368481d0f5990b7ba5ba.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/Sprites/Enemigos/guardian_camino/sprites/fase_01/derrota/derrota_02.png"
-dest_files=["res://.godot/imported/derrota_02.png-8702c6dd6140ade5f61dbd0fe228656d.ctex"]
+source_file="res://Assets/Sprites/Enemigos/guardian_camino/sprites/fase_01/derrota/derrota_02.png"
+dest_files=["res://.godot/imported/derrota_02.png-62c8bbccd57b368481d0f5990b7ba5ba.ctex"]
 
 [params]
 

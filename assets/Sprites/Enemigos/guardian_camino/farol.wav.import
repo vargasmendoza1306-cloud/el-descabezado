@@ -3,12 +3,12 @@
 importer="wav"
 type="AudioStreamWAV"
 uid="uid://dprhyne1b6ahf"
-path="res://.godot/imported/farol.wav-a968615e20749d6b0e251317595334e9.sample"
+path="res://.godot/imported/farol.wav-bdd74af9de9c32ceceefacec4d5d93ac.sample"
 
 [deps]
 
-source_file="res://assets/Sprites/Enemigos/guardian_camino/farol.wav"
-dest_files=["res://.godot/imported/farol.wav-a968615e20749d6b0e251317595334e9.sample"]
+source_file="res://Assets/Sprites/Enemigos/guardian_camino/farol.wav"
+dest_files=["res://.godot/imported/farol.wav-bdd74af9de9c32ceceefacec4d5d93ac.sample"]
 
 [params]
 

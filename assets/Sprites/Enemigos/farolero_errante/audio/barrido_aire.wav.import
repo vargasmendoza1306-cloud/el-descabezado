@@ -3,12 +3,12 @@
 importer="wav"
 type="AudioStreamWAV"
 uid="uid://ccmoue5ahh65d"
-path="res://.godot/imported/barrido_aire.wav-a5d671576eca3c9873debdbfb252eb0b.sample"
+path="res://.godot/imported/barrido_aire.wav-3bbf791ee9b453701b46dadc5fcdbf6e.sample"
 
 [deps]
 
-source_file="res://assets/Sprites/Enemigos/farolero_errante/audio/barrido_aire.wav"
-dest_files=["res://.godot/imported/barrido_aire.wav-a5d671576eca3c9873debdbfb252eb0b.sample"]
+source_file="res://Assets/Sprites/Enemigos/farolero_errante/audio/barrido_aire.wav"
+dest_files=["res://.godot/imported/barrido_aire.wav-3bbf791ee9b453701b46dadc5fcdbf6e.sample"]
 
 [params]
 

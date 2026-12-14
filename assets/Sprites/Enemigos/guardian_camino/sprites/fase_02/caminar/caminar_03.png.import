@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://bmpccltdm8lu8"
-path="res://.godot/imported/caminar_03.png-d81f97243bb619e788463671c94510cc.ctex"
+path="res://.godot/imported/caminar_03.png-c35893e2b8e42e53758b43eb88d98e8b.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/Sprites/Enemigos/guardian_camino/sprites/fase_02/caminar/caminar_03.png"
-dest_files=["res://.godot/imported/caminar_03.png-d81f97243bb619e788463671c94510cc.ctex"]
+source_file="res://Assets/Sprites/Enemigos/guardian_camino/sprites/fase_02/caminar/caminar_03.png"
+dest_files=["res://.godot/imported/caminar_03.png-c35893e2b8e42e53758b43eb88d98e8b.ctex"]
 
 [params]
 

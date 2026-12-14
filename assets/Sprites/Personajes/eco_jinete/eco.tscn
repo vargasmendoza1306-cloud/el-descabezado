@@ -1,0 +1,93 @@
+[gd_scene format=3]
+
+[ext_resource type="SpriteFrames" path="res://Assets/Sprites/Personajes/eco_jinete/animaciones.tres" id="1"]
+[ext_resource type="Script" path="res://Assets/Sprites/Personajes/eco_jinete/eco.gd" id="2"]
+[ext_resource type="Script" uid="uid://dymp0xkyl5wh2" path="res://scripts/destello.gd" id="3"]
+[ext_resource type="Script" uid="uid://bffcw0e2k103j" path="res://scripts/barra.gd" id="4"]
+[ext_resource type="Script" path="res://Assets/Sprites/Personajes/eco_jinete/marca.gd" id="marca"]
+
+[sub_resource type="RectangleShape2D" id="Cuerpo"]
+size = Vector2(76,81)
+
+[sub_resource type="RectangleShape2D" id="Carga"]
+size = Vector2(74, 70)
+
+[sub_resource type="RectangleShape2D" id="Pisoton"]
+size = Vector2(144, 24)
+
+[sub_resource type="RectangleShape2D" id="Patada"]
+size = Vector2(72, 46)
+
+[node name="Eco" type="CharacterBody2D"]
+collision_layer = 2
+collision_mask = 1
+script = ExtResource("2")
+vida = 60
+experiencia = 100
+
+[node name="personaje" type="AnimatedSprite2D" parent="."]
+sprite_frames = ExtResource("1")
+animation = &"reposo"
+texture_filter = 1
+offset = Vector2(0,-240)
+scale = Vector2(0.39,0.39)
+
+[node name="Cuerpo" type="CollisionShape2D" parent="."]
+position = Vector2(0,-40.5)
+shape = SubResource("Cuerpo")
+
+[node name="Carga" type="Area2D" parent="."]
+collision_layer = 0
+collision_mask = 1
+monitoring = false
+monitorable = false
+
+[node name="Forma" type="CollisionShape2D" parent="Carga"]
+position = Vector2(44, -40)
+shape = SubResource("Carga")
+debug_color = Color(1,0.34,0.15,0.55)
+
+[node name="Pisoton" type="Area2D" parent="."]
+collision_layer = 0
+collision_mask = 1
+monitoring = false
+monitorable = false
+
+[node name="Forma" type="CollisionShape2D" parent="Pisoton"]
+position = Vector2(72, -12)
+shape = SubResource("Pisoton")
+debug_color = Color(1,0.34,0.15,0.55)
+
+[node name="Patada" type="Area2D" parent="."]
+collision_layer = 0
+collision_mask = 1
+monitoring = false
+monitorable = false
+
+[node name="Forma" type="CollisionShape2D" parent="Patada"]
+position = Vector2(-64, -55)
+shape = SubResource("Patada")
+debug_color = Color(1,0.34,0.15,0.55)
+
+[node name="Destello" type="Node" parent="."]
+script = ExtResource("3")
+
+[node name="Vida" type="Node2D" parent="."]
+position = Vector2(0, -165)
+scale = Vector2(4,1)
+script = ExtResource("4")
+
+[node name="Huella" type="Node2D" parent="."]
+visible = false
+z_index = 4
+script = ExtResource("marca")
+
+[node name="Impacto" type="Area2D" parent="Huella"]
+collision_layer = 0
+collision_mask = 1
+monitoring = false
+monitorable = false
+
+[node name="Forma" type="CollisionShape2D" parent="Huella/Impacto"]
+position = Vector2(0, -12)
+shape = SubResource("Pisoton")

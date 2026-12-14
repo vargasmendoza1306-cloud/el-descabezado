@@ -42,8 +42,7 @@ func _physics_process(delta: float) -> void:
 		return
 	var jugador := get_tree().get_first_node_in_group(&"jugador") as CharacterBody2D
 	velocity.x = 0.0
-	if not is_on_floor():
-		velocity.y += 980.0 * delta
+	velocity.y += 980.0 * delta
 
 	if estado in [Estado.REPOSO, Estado.CAMINAR]:
 		_decidir_movimiento(jugador)
@@ -68,6 +67,7 @@ func _decidir_movimiento(jugador: CharacterBody2D) -> void:
 	area_de_ataque.position.x = absf(base_ataque.x) * direccion
 	if absf(diferencia.x) <= alcance_inicio:
 		impacto_aplicado = false
+		Dialogos.combate(self, "farolero")
 		_cambiar_estado(Estado.AVISO, &"aviso")
 	else:
 		velocity.x = velocidad * direccion
@@ -138,6 +138,7 @@ func recibir_golpe(cantidad: int) -> void:
 	$BarraVida.actualizar(vida, vida_maxima)
 	$DestelloDano.activar()
 	if vida == 0:
+		Dialogos.recuerdo("farolero")
 		_cambiar_estado(Estado.DERROTA, &"derrota")
 		$area_de_colision.set_deferred(&"disabled", true)
 		GameState.add_exp(experiencia)

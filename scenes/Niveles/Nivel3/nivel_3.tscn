@@ -1,4 +1,5 @@
 [gd_scene format=4 uid="uid://culufkdibv7kd"]
+[ext_resource type="PackedScene" path="res://scenes/Extras/vigia_de_piedra.tscn" id="vigia"]
 
 [ext_resource type="PackedScene" uid="uid://b0qa3h6616jh7" path="res://scenes/Extras/descabezado.tscn" id="1_xy41y"]
 [ext_resource type="Shader" uid="uid://bh85rcd5cqwdb" path="res://Tile_Maps/Shader/descabezado_night_tilemap.gdshader" id="2_qfau8"]
@@ -85,7 +86,15 @@ script = ExtResource("4_m8hdw")
 efecto1 = NodePath("../audio/AudioStreamPlayer")
 
 [node name="FaroleroErrante3" parent="enemigos_contenedor" unique_id=1049598495 instance=ExtResource("2_u55qq")]
-position = Vector2(2164, 585)
+position = Vector2(1680, 800)
+
+[node name="Vigia" parent="enemigos_contenedor" instance=ExtResource("vigia")]
+position = Vector2(1230,775)
+
+[node name="FaroleroAlto" parent="enemigos_contenedor" instance=ExtResource("2_u55qq")]
+position = Vector2(2140, 595)
+vida_maxima = 6
+distancia_deteccion = 145.0
 
 [node name="audio" type="Node" parent="." unique_id=990812415]
 

@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://b4laqnkukoy3h"
-path="res://.godot/imported/camino_marcado_04.png-ebd9ea3f52b1b40639efdeede4d4fb44.ctex"
+path="res://.godot/imported/camino_marcado_04.png-9f48b0dae6faf115fc3de06990569a1e.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/Sprites/Enemigos/guardian_camino/sprites/fase_02/camino_marcado/camino_marcado_04.png"
-dest_files=["res://.godot/imported/camino_marcado_04.png-ebd9ea3f52b1b40639efdeede4d4fb44.ctex"]
+source_file="res://Assets/Sprites/Enemigos/guardian_camino/sprites/fase_02/camino_marcado/camino_marcado_04.png"
+dest_files=["res://.godot/imported/camino_marcado_04.png-9f48b0dae6faf115fc3de06990569a1e.ctex"]
 
 [params]
 

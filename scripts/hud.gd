@@ -95,9 +95,13 @@ func _trigger_death_and_restart() -> void:
 		DEATH_RESET_SECONDS
 	)
 	await get_tree().create_timer(DEATH_RESET_SECONDS).timeout
-	_reset_game_to_start()
+	if get_tree().current_scene.has_method("reintentar"):
+		get_tree().current_scene.reintentar()
+	else:
+		_reset_game_to_start()
 
 func _reset_game_to_start() -> void:
+	SaveSystem.reanudar = false
 	GameState.reset_state()
 	if get_tree().current_scene != self:
 		get_tree().call_deferred("reload_current_scene")
@@ -118,7 +122,7 @@ func _on_level_up(new_level: int) -> void:
 	if new_level == 2:
 		msg += "\nDash disponible al recuperar las herraduras"
 	elif new_level == 3:
-		msg += "\nNueva habilidad: Eco del Cuello"
+		msg += "\nGolpes y patadas reforzados"
 	elif new_level == MAX_LEVEL:
 		msg += "\n¡Llegaste al Nivel 4 (Nivel Máximo)!"
 
@@ -181,8 +185,10 @@ func _on_habilidades_pressed() -> void:
 		_show_popup("Habilidades Desbloqueadas", lista, 3.5)
 
 func _on_guardar_pressed() -> void:
+	if GameState.hp <= 0:
+		return
 	if SaveSystem.save_game():
-		_show_popup("Guardado", "Partida guardada correctamente en JSON.", 2.5)
+		_show_popup("Guardado", "Al volver, comenzarás al inicio de este nivel.", 2.5)
 	else:
 		_show_popup("Error", "No se pudo guardar la partida.", 2.5)
 

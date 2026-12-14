@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://cij5ou8ecssm7"
-path="res://.godot/imported/embestida_02.png-ddbfb58b1850f72b168579100acd2969.ctex"
+path="res://.godot/imported/embestida_02.png-6b0ba7e743f4c88f37cb98a8dc5020c5.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/Sprites/Enemigos/guardian_camino/sprites/fase_01/embestida/embestida_02.png"
-dest_files=["res://.godot/imported/embestida_02.png-ddbfb58b1850f72b168579100acd2969.ctex"]
+source_file="res://Assets/Sprites/Enemigos/guardian_camino/sprites/fase_01/embestida/embestida_02.png"
+dest_files=["res://.godot/imported/embestida_02.png-6b0ba7e743f4c88f37cb98a8dc5020c5.ctex"]
 
 [params]
 

@@ -1,0 +1,45 @@
+[gd_scene format=3]
+[ext_resource type="SpriteFrames" path="res://sereno/animaciones.tres" id="1"]
+[ext_resource type="Script" path="res://sereno/sereno.gd" id="2"]
+[ext_resource type="Script" path="res://comun/destello.gd" id="3"]
+[ext_resource type="Script" path="res://comun/barra.gd" id="4"]
+[sub_resource type="RectangleShape2D" id="Cuerpo"]
+size = Vector2(26,62)
+
+[sub_resource type="RectangleShape2D" id="Empujon"]
+size = Vector2(46, 44)
+
+[node name="Sereno" type="CharacterBody2D"]
+collision_layer = 2
+collision_mask = 1
+script = ExtResource("2")
+
+[node name="personaje" type="AnimatedSprite2D" parent="."]
+sprite_frames = ExtResource("1")
+animation = &"reposo"
+texture_filter = 1
+offset = Vector2(0,-194)
+scale = Vector2(0.21,0.21)
+
+[node name="Cuerpo" type="CollisionShape2D" parent="."]
+position = Vector2(0,-31.0)
+shape = SubResource("Cuerpo")
+
+[node name="Empujon" type="Area2D" parent="."]
+collision_layer = 0
+collision_mask = 1
+monitoring = false
+monitorable = false
+
+[node name="Forma" type="CollisionShape2D" parent="Empujon"]
+position = Vector2(28, -33)
+shape = SubResource("Empujon")
+debug_color = Color(1,0.34,0.15,0.55)
+
+[node name="Destello" type="Node" parent="."]
+script = ExtResource("3")
+
+[node name="Vida" type="Node2D" parent="."]
+position = Vector2(0, -92)
+scale = Vector2(1.5,1)
+script = ExtResource("4")

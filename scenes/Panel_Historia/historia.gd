@@ -1,33 +1,21 @@
 extends Control
+signal continuar
+@export var _enemigos: Node
+var listo := false
 
-
-
-@export var _enemigos:Node
-
-#@onready var _musica: AudioStreamPlayer = $Node/Musica
-@onready var _efecto1 = $Node/Efecto1
-
-
-
-# Called when the node enters the scene tree for the first time.
 func _ready() -> void:
-	
-	pass # Replace with function body.
-
+	if name == &"Victoria":
+		create_tween().tween_property($Cielo, "color", Color("#573951"), 2.0)
+	_enemigos.process_mode = Node.PROCESS_MODE_DISABLED
+	for nodo in _enemigos.get_children():
+		nodo.hide()
+	await get_tree().create_timer(0.25).timeout
+	listo = true
 
 func _input(event: InputEvent) -> void:
-	if event.is_action_pressed("ui_accept"):
-		
-		_efecto1.play()
-		
-		await get_tree().create_timer(1).timeout
-		
-		eliminar_enemigos()
-		
-		pass
-
-func eliminar_enemigos() -> void:
-	for enemigos in _enemigos.get_children():
-		enemigos.queue_free()
-		pass
-	pass
+	if listo and event.is_action_pressed("ui_accept"):
+		listo = false
+		get_viewport().set_input_as_handled()
+		$Node/Efecto1.play()
+		await get_tree().create_timer(0.35).timeout
+		continuar.emit()

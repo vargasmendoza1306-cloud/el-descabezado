@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://y0jmajel2566"
-path="res://.godot/imported/reposo_01.png-1b7dd2575d2d4c9f637484f1fccfeeb2.ctex"
+path="res://.godot/imported/reposo_01.png-ef39957705e7c1df58bade65b98a35dc.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/Sprites/Enemigos/guardian_camino/sprites/fase_02/reposo/reposo_01.png"
-dest_files=["res://.godot/imported/reposo_01.png-1b7dd2575d2d4c9f637484f1fccfeeb2.ctex"]
+source_file="res://Assets/Sprites/Enemigos/guardian_camino/sprites/fase_02/reposo/reposo_01.png"
+dest_files=["res://.godot/imported/reposo_01.png-ef39957705e7c1df58bade65b98a35dc.ctex"]
 
 [params]
 
